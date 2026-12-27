@@ -1,4 +1,4 @@
-// Copies the live catalogue into the storefront, for hosting it without the Laravel backend.
+// Saves a copy of the catalogue, shown on Vercel while the Laravel backend cannot be reached.
 // Run `npm run snapshot` with the backend running, then commit the changed files.
 import { mkdir, rm, writeFile } from "node:fs/promises";
 

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useRef, useState, type FormEvent } from "react";
 import { flushSync } from "react-dom";
 import { send } from "@/lib/client";
-import { noBackend, productEmail, productWhatsapp, rupees, site } from "@/lib/site";
+import { productEmail, productWhatsapp, rupees, site } from "@/lib/site";
 import type { Product } from "@/lib/types";
 import { FormError, formValues, TextArea, TextField } from "./form";
 import { Icon, WhatsAppIcon } from "./icons";
@@ -79,10 +79,10 @@ export function Inquire({ product: p, className = "btn-navy" }: { product: Produ
                 <span className={`${badge} bg-gold-bright/30`}><Icon name="mail" className="size-6" /></span>
                 <span className="min-w-0 font-medium">Email<span className={note}>{site.email}</span></span>
               </a>
-              {!noBackend && <button type="button" onClick={() => setCallBack(true)} className={option}>
+              <button type="button" onClick={() => setCallBack(true)} className={option}>
                 <span className={`${badge} bg-mist`}><Icon name="phone" className="size-6" /></span>
                 <span className="min-w-0 font-medium">Request a call<span className={note}>Leave your number and we call you</span></span>
-              </button>}
+              </button>
             </div>
           ) : (
             <form onSubmit={submit} className="mt-4 grid gap-4">

@@ -14,9 +14,6 @@ export const site = {
 
 export const whatsappLink = (text: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 
-/** True when the site is hosted without the Laravel backend. Set in next.config.ts. */
-export const noBackend = process.env.SNAPSHOT === "1";
-
 export const generalWhatsapp = whatsappLink("Assalam o Alaikum, I need help with a security system.");
 
 type Asked = { name: string; slug: string; sku?: string | null; price: number | null };

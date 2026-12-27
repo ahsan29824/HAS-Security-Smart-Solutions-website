@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getCategories, getProducts, pricesShown } from "@/lib/api";
 import { categoryPhoto } from "@/lib/category-photo";
-import { noBackend, site } from "@/lib/site";
+import { site } from "@/lib/site";
 import { AccountLink } from "./account-link";
 import { CartButton } from "./cart-ui";
 import { Icon, Logo } from "./icons";
@@ -57,7 +57,7 @@ export async function Header() {
             <span className="round-icon"><Icon name="phone" /></span>
             <span className="text-sm leading-snug"><span className="block text-steel">Call us</span><span className="block font-semibold tabular-nums">{site.phone}</span></span>
           </a>
-          {!noBackend && <AccountLink />}
+          <AccountLink />
           <MobileMenu categories={categories} links={[navLinks[0], ...brandLinks, ...navLinks.slice(1)]} />
         </div>
       </div>

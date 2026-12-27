@@ -1,21 +1,27 @@
 import "server-only";
-import { noBackend } from "./site";
 import { fromSnapshot } from "./snapshot";
 import type { Category, Filters, Paginated, Product, ProductDetail } from "./types";
 
-export const API_URL = process.env.API_URL ?? "http://localhost:8000/api/v1";
+export const API_URL = process.env.BACKEND_API ?? "http://localhost:8000/api/v1";
 export const CATALOG_TAG = "catalog";
 
 /** Catalogue reads are cached for a minute and cleared at once when the owner saves in /admin. */
 async function catalog<T>(path: string): Promise<T | null> {
-  if (noBackend) return fromSnapshot(path) as T | null;
-  const res = await fetch(`${API_URL}${path}`, {
-    headers: { Accept: "application/json" },
-    next: { revalidate: 60, tags: [CATALOG_TAG] },
-  });
-  if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`Catalogue request ${path} failed with status ${res.status}`);
-  return res.json();
+  try {
+    const res = await fetch(`${API_URL}${path}`, {
+      headers: { Accept: "application/json" },
+      next: { revalidate: 60, tags: [CATALOG_TAG] },
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`Catalogue request ${path} failed with status ${res.status}`);
+    return await res.json();
+  } catch (error) {
+    // On Vercel the shop stays open with the saved catalogue while the backend is away.
+    if (!process.env.USE_SAVED_CATALOGUE) throw error;
+    console.error(error);
+    return fromSnapshot(path) as T | null;
+  }
 }
 
 const list = async <T>(path: string) => (await catalog<{ data: T[] }>(path))?.data ?? [];
