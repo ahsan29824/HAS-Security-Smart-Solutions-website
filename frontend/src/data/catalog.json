@@ -245,8 +245,7 @@
    "stock_status": "in_stock",
    "purchasable": false,
    "images": [
-    "/catalogue/kit.webp",
-    "/catalogue/package-hikvision-8.webp"
+    "/catalogue/kit.webp"
    ],
    "brand": {
     "name": "Hikvision",
@@ -268,7 +267,7 @@
    },
    "meta_title": null,
    "meta_description": null,
-   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "updated_at": "2026-12-27T16:39:14.000000Z",
    "featured": true
   },
   {
@@ -281,8 +280,7 @@
    "stock_status": "in_stock",
    "purchasable": false,
    "images": [
-    "/catalogue/dahuacams.webp",
-    "/catalogue/package-dahua-16.webp"
+    "/catalogue/dahuacams.webp"
    ],
    "brand": {
     "name": "Dahua",
@@ -304,7 +302,7 @@
    },
    "meta_title": null,
    "meta_description": null,
-   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "updated_at": "2026-12-27T16:39:13.000000Z",
    "featured": true
   },
   {

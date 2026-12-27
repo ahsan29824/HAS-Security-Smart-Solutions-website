@@ -84,7 +84,7 @@ export default async function ProductPage({ params }: Props) {
                   <Icon name={inStock ? "check" : "close"} className="size-4" />{inStock ? "In stock" : "Out of stock"}
                 </p>
               </div>
-              {p.price === null && <p className="mt-2 text-steel">Ask us on WhatsApp, by email, or leave your number and we call you.</p>}
+              {p.price === null && <p className="mt-2 text-steel">Ask us on WhatsApp, call us, or send an email.</p>}
               <div className="mt-5 grid gap-3">
                 {p.price !== null && <AddToCart product={p} withQuantity />}
                 <Inquire product={p} className={p.price === null ? "btn-gold" : "btn-navy"} />

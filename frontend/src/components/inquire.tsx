@@ -65,11 +65,16 @@ export function Inquire({ product: p, className = "btn-navy" }: { product: Produ
               <button type="button" onClick={close} className="btn-navy mt-5 w-full">Back to the product</button>
             </div>
           ) : !callBack ? (
-            <div className="mt-4 grid gap-2.5">
-              <a href={productWhatsapp(p)} target="_blank" rel="noopener" onClick={close} className={option}>
-                <span className={`${badge} bg-[#dff3e6] text-[#128c4a]`}><WhatsAppIcon className="size-6" /></span>
-                <span className="min-w-0 font-medium">WhatsApp<span className={note}>{site.phone}</span></span>
-              </a>
+            <div className="mt-4 grid grid-cols-1 gap-2.5">
+              <div className="flex gap-2.5">
+                <a href={productWhatsapp(p)} target="_blank" rel="noopener" onClick={close} className={`${option} min-w-0 flex-1`}>
+                  <span className={`${badge} bg-[#dff3e6] text-[#128c4a]`}><WhatsAppIcon className="size-6" /></span>
+                  <span className="min-w-0 font-medium">WhatsApp<span className={note}>{site.phone}</span></span>
+                </a>
+                <a href={`tel:${site.phoneIntl}`} aria-label={`Call ${site.phone}`} className="flex w-19 shrink-0 flex-col items-center justify-center gap-1 rounded-xl bg-navy-900 text-copy font-medium text-white transition-colors duration-200 hover:bg-navy-950">
+                  <Icon name="phone" className="size-5 text-gold-bright" />Call
+                </a>
+              </div>
               <a href={productEmail(p)} className={option}>
                 <span className={`${badge} bg-gold-bright/30`}><Icon name="mail" className="size-6" /></span>
                 <span className="min-w-0 font-medium">Email<span className={note}>{site.email}</span></span>
