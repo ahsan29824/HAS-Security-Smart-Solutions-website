@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { send } from "@/lib/client";
-import { site } from "@/lib/site";
+import { noBackend, site, whatsappLink } from "@/lib/site";
 import { FormError, formValues, SelectField, TextArea, TextField } from "./form";
 
 export function InquiryForm({ categories, interest }: { categories: string[]; interest: string }) {
@@ -12,17 +12,23 @@ export function InquiryForm({ categories, interest }: { categories: string[]; in
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const form = e.currentTarget;
+    const values = formValues(e.currentTarget);
+    if (noBackend) {
+      const lines = ["name", "phone", "email", "area", "interest", "message"]
+        .flatMap((key) => (values[key] ? [`${key[0].toUpperCase()}${key.slice(1)}: ${values[key]}`] : []));
+      window.open(whatsappLink(`Assalam o Alaikum, I want a free site survey.\n${lines.join("\n")}`), "_blank", "noopener");
+      return setState({ done: true });
+    }
     setState({ busy: true });
-    const result = await send("POST", "/inquiries", formValues(form));
+    const result = await send("POST", "/inquiries", values);
     setState(result.ok ? { done: true } : { message: result.message, errors: result.errors });
   }
 
   if (state.done) {
     return (
       <div ref={(el) => el?.scrollIntoView({ block: "center" })} role="status" className="self-start rounded-xl border border-line bg-mist p-7">
-        <h2 className="text-2xl">Request received</h2>
-        <p className="mt-2">We will call you to fix a time. If it is urgent, call <a href={`tel:${site.phoneIntl}`} className="text-link underline">{site.phone}</a>.</p>
+        <h2 className="text-2xl">{noBackend ? "Press send in WhatsApp" : "Request received"}</h2>
+        <p className="mt-2">{noBackend ? "Your details are filled in there. Once you send them, we will call you to fix a time." : "We will call you to fix a time."} If it is urgent, call <a href={`tel:${site.phoneIntl}`} className="text-link underline">{site.phone}</a>.</p>
         <button type="button" onClick={() => setState({})} className="btn-line mt-5">Send another request</button>
       </div>
     );
@@ -45,7 +51,7 @@ export function InquiryForm({ categories, interest }: { categories: string[]; in
       <div className="hidden" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
       <div className="space-y-4 sm:col-span-2">
         <FormError>{state.message}</FormError>
-        <button disabled={state.busy} className="btn-gold w-full sm:w-auto">{state.busy ? "Sending" : "Request free survey"}</button>
+        <button disabled={state.busy} className="btn-gold w-full sm:w-auto">{state.busy ? "Sending" : noBackend ? "Send on WhatsApp" : "Request free survey"}</button>
       </div>
     </form>
   );

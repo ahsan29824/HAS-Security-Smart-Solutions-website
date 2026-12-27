@@ -1,4 +1,6 @@
 import "server-only";
+import { noBackend } from "./site";
+import { fromSnapshot } from "./snapshot";
 import type { Category, Filters, Paginated, Product, ProductDetail } from "./types";
 
 export const API_URL = process.env.API_URL ?? "http://localhost:8000/api/v1";
@@ -6,6 +8,7 @@ export const CATALOG_TAG = "catalog";
 
 /** Catalogue reads are cached for a minute and cleared at once when the owner saves in /admin. */
 async function catalog<T>(path: string): Promise<T | null> {
+  if (noBackend) return fromSnapshot(path) as T | null;
   const res = await fetch(`${API_URL}${path}`, {
     headers: { Accept: "application/json" },
     next: { revalidate: 60, tags: [CATALOG_TAG] },

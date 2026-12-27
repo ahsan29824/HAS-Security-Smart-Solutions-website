@@ -49,7 +49,7 @@ export default async function ProductPage({ params }: Props) {
           "@type": "Product",
           "@id": `${url}#product`,
           name: p.name,
-          image: p.images,
+          image: p.images.map((src) => new URL(src, site.url).href),
           description: p.short_description ?? p.name,
           sku: p.sku ?? undefined,
           category: p.category.name,

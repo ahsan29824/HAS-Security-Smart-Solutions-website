@@ -2,6 +2,8 @@ import { cookies } from "next/headers";
 import { NextResponse, type NextRequest } from "next/server";
 import { API_URL } from "@/lib/api";
 import { MARKER_COOKIE, TOKEN_COOKIE } from "@/lib/session";
+import { noBackend } from "@/lib/site";
+import { fromSnapshot } from "@/lib/snapshot";
 
 // Only what the browser needs. Everything else in the API stays unreachable from here.
 const ALLOWED = [
@@ -15,6 +17,11 @@ const THIRTY_DAYS = 60 * 60 * 24 * 30;
 async function handler(request: NextRequest, { params }: { params: Promise<{ path: string[] }> }) {
   const path = (await params).path.join("/");
   if (!ALLOWED.includes(`${request.method} ${path}`)) return NextResponse.json({ message: "Not found" }, { status: 404 });
+  if (noBackend) {
+    return path === "products"
+      ? NextResponse.json(fromSnapshot(`/products${request.nextUrl.search}`))
+      : NextResponse.json({ message: "Service unavailable" }, { status: 503 });
+  }
 
   // Browsers cannot send JSON from another website without permission, so this blocks forged form posts.
   const hasBody = Number(request.headers.get("content-length") ?? 0) > 0;

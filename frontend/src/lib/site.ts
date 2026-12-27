@@ -9,10 +9,13 @@ export const site = {
   whatsapp: "923712456183",
   email: "hasanansarisolution@gmail.com",
   location: "Karachi, Pakistan",
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
+  url: (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
 };
 
 export const whatsappLink = (text: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+
+/** True when the site is hosted without the Laravel backend. Set in next.config.ts. */
+export const noBackend = process.env.SNAPSHOT === "1";
 
 export const generalWhatsapp = whatsappLink("Assalam o Alaikum, I need help with a security system.");
 

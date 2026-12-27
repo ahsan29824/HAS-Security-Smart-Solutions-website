@@ -1,0 +1,1071 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "name": "CCTV Camera & Surveillance Systems",
+   "slug": "cctv-surveillance",
+   "icon": "cctv",
+   "short_description": "Cameras and recorders with night vision and live view on your mobile.",
+   "description": "We supply and install Hikvision and Dahua CCTV for homes, shops, offices and factories across Karachi. Choose a camera or recorder below, or ask for a complete system with wiring, setup and mobile view.",
+   "includes": [
+    "Hikvision and Dahua bullet and dome cameras",
+    "4, 8, 16 and 32 channel DVR and NVR",
+    "Night vision",
+    "Live view on mobile",
+    "Complete wiring and setup"
+   ],
+   "products_count": 5
+  },
+  {
+   "id": 2,
+   "name": "Fire Alarm & Safety Systems",
+   "slug": "fire-alarm-safety",
+   "icon": "fire",
+   "short_description": "Panels, detectors and sirens that warn everyone early.",
+   "description": "Fire alarm systems for offices, warehouses, schools, clinics and markets. We plan the zones, run the wiring, test every device and maintain the system afterwards.",
+   "includes": [
+    "Fire alarm control panels",
+    "Smoke detectors",
+    "Heat detectors",
+    "Manual call points",
+    "Hooters and sirens",
+    "Wiring and maintenance"
+   ],
+   "products_count": 5
+  },
+  {
+   "id": 3,
+   "name": "Access Control & Smart Door Locks",
+   "slug": "access-control-smart-locks",
+   "icon": "access",
+   "short_description": "Open doors by fingerprint, face, card or code, and track attendance.",
+   "description": "Decide who can enter, and when. From a smart lock for one flat to face recognition and attendance for a full office, we set up the hardware and enrol your people.",
+   "includes": [
+    "Fingerprint access",
+    "Face recognition terminals",
+    "Smart door locks",
+    "RFID cards and readers",
+    "Biometric attendance systems"
+   ],
+   "products_count": 5
+  },
+  {
+   "id": 4,
+   "name": "Video Door Phone & Intercom Systems",
+   "slug": "video-door-phone-intercom",
+   "icon": "intercom",
+   "short_description": "See and speak to visitors before you open the gate.",
+   "description": "Video door phones for bungalows and flats, and audio intercoms for apartments and offices. One gate station can ring several rooms.",
+   "includes": [
+    "Video door phones",
+    "Audio intercoms",
+    "Gate stations",
+    "Indoor monitors"
+   ],
+   "products_count": 2
+  },
+  {
+   "id": 5,
+   "name": "POS Systems",
+   "slug": "pos-systems",
+   "icon": "pos",
+   "short_description": "Billing counters for retail stores, restaurants and shops.",
+   "description": "Everything a billing counter needs: touch terminal, receipt printer, barcode scanner and cash drawer. We set up the billing and inventory software and train your staff.",
+   "includes": [
+    "POS touch terminals",
+    "Thermal receipt printers",
+    "Barcode scanners",
+    "Cash drawers",
+    "Billing and inventory software setup"
+   ],
+   "products_count": 4
+  },
+  {
+   "id": 6,
+   "name": "Automatic Gate & Barrier Systems",
+   "slug": "automatic-gate-barrier",
+   "icon": "gate",
+   "short_description": "Motors and barriers you control by remote or mobile app.",
+   "description": "Automate the gate you already have, or control vehicles with a boom barrier. We check the weight and size of your gate first, so the motor fits the job.",
+   "includes": [
+    "Sliding gate motors",
+    "Swing gate motors",
+    "Boom barrier arms",
+    "Remote and mobile app control"
+   ],
+   "products_count": 4
+  },
+  {
+   "id": 7,
+   "name": "Networking & Structured Cabling",
+   "slug": "networking-structured-cabling",
+   "icon": "network",
+   "short_description": "Cabling, switches, WiFi and racks for a stable network.",
+   "description": "A tidy, labelled network that is easy to maintain. We run LAN and fiber, install switches and racks, and set up WiFi that reaches every floor.",
+   "includes": [
+    "LAN cabling",
+    "Fiber optic solutions",
+    "Network switches",
+    "Enterprise WiFi setup",
+    "Server racks"
+   ],
+   "products_count": 4
+  },
+  {
+   "id": 8,
+   "name": "BMS & Smart Building / ELV Solutions",
+   "slug": "bms-smart-building-elv",
+   "icon": "building",
+   "short_description": "Security, fire, access and energy managed from one screen.",
+   "description": "For offices, plazas and apartment projects that need their low-voltage systems to work together. We design, integrate and commission the complete ELV package.",
+   "includes": [
+    "Building management systems",
+    "Integrated CCTV, fire and access control",
+    "Energy and equipment monitoring",
+    "ELV design and commissioning"
+   ],
+   "products_count": 1
+  }
+ ],
+ "products": [
+  {
+   "id": 30,
+   "name": "Hikvision 2MP Mini Bullet Camera",
+   "slug": "hikvision-2mp-mini-bullet-camera",
+   "sku": "DS-2CE16D0T-IRPF",
+   "short_description": "1080p analog bullet with 20 m night vision for outdoor walls.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/bullet.webp",
+    "/catalogue/kit.webp"
+   ],
+   "brand": {
+    "name": "Hikvision",
+    "slug": "hikvision"
+   },
+   "category": {
+    "name": "CCTV Camera & Surveillance Systems",
+    "slug": "cctv-surveillance",
+    "icon": "cctv"
+   },
+   "description": "<p>A compact outdoor camera for gates, shop fronts and boundary walls. It connects to a DVR over coaxial cable.</p><h3>Why choose it</h3><ul><li>Clear 1080p picture day and night</li><li>Sealed against rain and dust</li><li>Small body that mounts on a wall or ceiling</li></ul>",
+   "specifications": {
+    "Resolution": "2MP (1920 x 1080)",
+    "Lens": "2.8 mm or 3.6 mm fixed",
+    "Night vision": "Infrared, up to 20 m",
+    "Weather rating": "IP66",
+    "Connection": "Coaxial (works with HD-TVI DVR)",
+    "Power": "12 V DC"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 29,
+   "name": "Hikvision 2MP Indoor Dome Camera",
+   "slug": "hikvision-2mp-indoor-dome-camera",
+   "sku": "DS-2CE56D0T-IRPF",
+   "short_description": "1080p analog dome with 20 m night vision for rooms and shops.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/dome.webp",
+    "/catalogue/kit.webp"
+   ],
+   "brand": {
+    "name": "Hikvision",
+    "slug": "hikvision"
+   },
+   "category": {
+    "name": "CCTV Camera & Surveillance Systems",
+    "slug": "cctv-surveillance",
+    "icon": "cctv"
+   },
+   "description": "<p>A low-profile ceiling camera for shops, offices, corridors and reception areas.</p><h3>Why choose it</h3><ul><li>Wide view from a corner or ceiling</li><li>Discreet design for indoor use</li><li>Works with the same DVR as bullet cameras</li></ul>",
+   "specifications": {
+    "Resolution": "2MP (1920 x 1080)",
+    "Lens": "2.8 mm or 3.6 mm fixed",
+    "Night vision": "Infrared, up to 20 m",
+    "Use": "Indoor",
+    "Connection": "Coaxial (works with HD-TVI DVR)",
+    "Power": "12 V DC"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 28,
+   "name": "Hikvision 8 Channel Turbo HD DVR",
+   "slug": "hikvision-8-channel-turbo-hd-dvr",
+   "sku": "IDS-7108HQHI-M1/S",
+   "short_description": "8 channel DVR with motion alerts for people and vehicles.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/dvr.webp",
+    "/catalogue/kit.webp"
+   ],
+   "brand": {
+    "name": "Hikvision",
+    "slug": "hikvision"
+   },
+   "category": {
+    "name": "CCTV Camera & Surveillance Systems",
+    "slug": "cctv-surveillance",
+    "icon": "cctv"
+   },
+   "description": "<p>Records up to 8 cameras and streams them to your mobile. It filters motion so you are alerted for people and vehicles.</p><h3>Why choose it</h3><ul><li>Watch live or recorded video on your mobile</li><li>Fewer false alerts from rain or animals</li><li>Compression that saves hard drive space</li></ul>",
+   "specifications": {
+    "Channels": "8",
+    "Video compression": "H.265 Pro+",
+    "Hard drive": "1 SATA bay (drive sold separately)",
+    "Outputs": "HDMI and VGA",
+    "Remote view": "Hik-Connect mobile app"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 27,
+   "name": "Hikvision 8 IP Camera Package",
+   "slug": "hikvision-8-ip-camera-package",
+   "sku": "HAS-HIK-IP8",
+   "short_description": "8 IP cameras, NVR, hard disk, wiring, installation and mobile view.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/kit.webp",
+    "/catalogue/package-hikvision-8.webp"
+   ],
+   "brand": {
+    "name": "Hikvision",
+    "slug": "hikvision"
+   },
+   "category": {
+    "name": "CCTV Camera & Surveillance Systems",
+    "slug": "cctv-surveillance",
+    "icon": "cctv"
+   },
+   "description": "<p>A complete 8 camera IP system for a home or business, supplied, wired and set up by our team.</p><h3>Why choose it</h3><ul><li>Everything in one package</li><li>Full HD picture day and night</li><li>Watch all 8 cameras on your mobile</li></ul>",
+   "specifications": {
+    "Cameras": "8 x Hikvision IP cameras, Full HD, day and night",
+    "Recorder": "8 channel NVR",
+    "Storage": "Hard disk included",
+    "Cable": "90 feet Cat6 coil with RJ45 connectors",
+    "Power": "PoE switch or power supply",
+    "Installation": "Complete wiring, setup and mobile view included"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 26,
+   "name": "Dahua 16 IP Camera Package",
+   "slug": "dahua-16-ip-camera-package",
+   "sku": "HAS-DAH-IP16",
+   "short_description": "16 IP cameras, NVR, hard disk, PoE switch, wiring and installation.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/dahuacams.webp",
+    "/catalogue/package-dahua-16.webp"
+   ],
+   "brand": {
+    "name": "Dahua",
+    "slug": "dahua"
+   },
+   "category": {
+    "name": "CCTV Camera & Surveillance Systems",
+    "slug": "cctv-surveillance",
+    "icon": "cctv"
+   },
+   "description": "<p>Full coverage for large homes, offices and commercial sites, supplied, wired and set up by our team.</p><h3>Why choose it</h3><ul><li>Covers every side of a large property</li><li>One network cable to each camera</li><li>Mobile view set up before we leave</li></ul>",
+   "specifications": {
+    "Cameras": "16 x Dahua IP cameras",
+    "Recorder": "16 channel NVR",
+    "Storage": "Hard disk included",
+    "Cable": "Cat6 cable coil with RJ45 connectors",
+    "Power": "PoE switch",
+    "Installation": "Complete wiring, setup and mobile view included"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 25,
+   "name": "4 Zone Conventional Fire Alarm Control Panel",
+   "slug": "4-zone-conventional-fire-alarm-control-panel",
+   "sku": "HAS-FP-04",
+   "short_description": "Control panel for small offices, shops and clinics.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/firepanel.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Fire Alarm & Safety Systems",
+    "slug": "fire-alarm-safety",
+    "icon": "fire"
+   },
+   "description": "<p>Shows which zone raised the alarm, so staff know where to go first.</p><h3>Why choose it</h3><ul><li>Clear zone lights and fault warnings</li><li>Keeps working on battery during load shedding</li><li>Works with standard detectors and call points</li></ul>",
+   "specifications": {
+    "Zones": "4",
+    "Type": "Conventional",
+    "Sounder outputs": "2",
+    "Mains supply": "220 V AC",
+    "Backup": "Battery compartment"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 24,
+   "name": "Photoelectric Smoke Detector",
+   "slug": "photoelectric-smoke-detector",
+   "sku": "HAS-SD-01",
+   "short_description": "Ceiling detector for offices, rooms and corridors.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/smoke.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Fire Alarm & Safety Systems",
+    "slug": "fire-alarm-safety",
+    "icon": "fire"
+   },
+   "description": "<p>Senses smoke from slow, smouldering fires before flames appear.</p><h3>Why choose it</h3><ul><li>Early warning for offices and bedrooms</li><li>Twist-off head for easy cleaning</li><li>Alarm light you can see from the floor</li></ul>",
+   "specifications": {
+    "Type": "Photoelectric",
+    "Connection": "2-wire conventional",
+    "Working voltage": "12 to 30 V DC",
+    "Indicator": "Red LED",
+    "Mounting": "Ceiling base included"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 23,
+   "name": "Heat Detector",
+   "slug": "heat-detector",
+   "sku": "HAS-HD-01",
+   "short_description": "For kitchens and dusty areas where smoke detectors false-alarm.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/heat.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Fire Alarm & Safety Systems",
+    "slug": "fire-alarm-safety",
+    "icon": "fire"
+   },
+   "description": "<p>Reacts to a fast rise in temperature, so cooking smoke and dust do not set it off.</p><h3>Why choose it</h3><ul><li>Right choice for kitchens, garages and workshops</li><li>Uses the same base and wiring as smoke detectors</li><li>Low maintenance</li></ul>",
+   "specifications": {
+    "Type": "Fixed temperature and rate of rise",
+    "Connection": "2-wire conventional",
+    "Working voltage": "12 to 30 V DC",
+    "Indicator": "Red LED",
+    "Mounting": "Ceiling base included"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 22,
+   "name": "Manual Call Point",
+   "slug": "manual-call-point",
+   "sku": "HAS-MCP-01",
+   "short_description": "Press-to-alarm unit for exits and staircases.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/callpoint.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Fire Alarm & Safety Systems",
+    "slug": "fire-alarm-safety",
+    "icon": "fire"
+   },
+   "description": "<p>Lets anyone raise the alarm by hand. Usually fitted beside exits and on each staircase landing.</p><h3>Why choose it</h3><ul><li>Resets with a key, no glass to replace</li><li>Clear marking that anyone understands</li><li>Fits standard back boxes</li></ul>",
+   "specifications": {
+    "Type": "Resettable",
+    "Connection": "2-wire conventional",
+    "Mounting": "Surface or flush",
+    "Colour": "Red"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 21,
+   "name": "Fire Alarm Hooter with Strobe",
+   "slug": "fire-alarm-hooter-with-strobe",
+   "sku": "HAS-HS-01",
+   "short_description": "Loud siren and flashing light for noisy areas.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/hooter.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Fire Alarm & Safety Systems",
+    "slug": "fire-alarm-safety",
+    "icon": "fire"
+   },
+   "description": "<p>Warns people by sound and light, which helps in factories, kitchens and halls.</p><h3>Why choose it</h3><ul><li>Seen as well as heard</li><li>Several units can run from one panel</li><li>Simple wall mounting</li></ul>",
+   "specifications": {
+    "Output": "Siren and red strobe",
+    "Working voltage": "24 V DC",
+    "Mounting": "Wall",
+    "Colour": "Red"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 20,
+   "name": "Face Recognition Terminal",
+   "slug": "face-recognition-terminal",
+   "sku": "HAS-FR-01",
+   "short_description": "Touch-free door entry and attendance by face.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/face.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Access Control & Smart Door Locks",
+    "slug": "access-control-smart-locks",
+    "icon": "access"
+   },
+   "description": "<p>People walk up, look at the screen and the door opens. Every entry is recorded with time and name.</p><h3>Why choose it</h3><ul><li>No cards to lose or share</li><li>Touch-free entry</li><li>Attendance records without extra hardware</li></ul>",
+   "specifications": {
+    "Unlock by": "Face, card or PIN",
+    "Use": "Door access and attendance",
+    "Network": "LAN",
+    "Mounting": "Wall"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 19,
+   "name": "Fingerprint and Keypad Access Terminal",
+   "slug": "fingerprint-and-keypad-access-terminal",
+   "sku": "HAS-FA-01",
+   "short_description": "Open one door by fingerprint, PIN or card.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/finger.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Access Control & Smart Door Locks",
+    "slug": "access-control-smart-locks",
+    "icon": "access"
+   },
+   "description": "<p>Gives staff and family keyless entry, and keeps everyone else out.</p><h3>Why choose it</h3><ul><li>Three ways to open the door</li><li>Add or remove people in seconds</li><li>Works with electric strikes and magnetic locks</li></ul>",
+   "specifications": {
+    "Unlock by": "Fingerprint, PIN or RFID card",
+    "Controls": "1 door",
+    "Working voltage": "12 V DC",
+    "Mounting": "Wall"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 18,
+   "name": "Biometric Attendance Machine",
+   "slug": "biometric-attendance-machine",
+   "sku": "HAS-BA-01",
+   "short_description": "Fingerprint and card attendance with time and payroll reports.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/attend.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Access Control & Smart Door Locks",
+    "slug": "access-control-smart-locks",
+    "icon": "access"
+   },
+   "description": "<p>Staff check in with a finger or card, and you get accurate attendance reports.</p><h3>Why choose it</h3><ul><li>Stops proxy attendance</li><li>Reports ready for payroll</li><li>Suits offices, schools and factories</li></ul>",
+   "specifications": {
+    "Check in by": "Fingerprint, card or PIN",
+    "Reports": "Time and payroll",
+    "Connection": "LAN and USB",
+    "Installation": "Setup and staff enrolment available"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 17,
+   "name": "Smart Door Lock with Fingerprint and App",
+   "slug": "smart-door-lock-with-fingerprint-and-app",
+   "sku": "HAS-SL-01",
+   "short_description": "Fingerprint, code, card, key and mobile app in one lock.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/smartlock.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Access Control & Smart Door Locks",
+    "slug": "access-control-smart-locks",
+    "icon": "access"
+   },
+   "description": "<p>Replace the lock on your main door or flat and stop carrying keys.</p><h3>Why choose it</h3><ul><li>Give guests a temporary code</li><li>See who opened the door in the app</li><li>A normal key still works as backup</li></ul>",
+   "specifications": {
+    "Unlock by": "Fingerprint, code, card, key and app",
+    "Door type": "Wood or metal, 35 to 60 mm",
+    "Power": "4 x AA batteries",
+    "Low battery": "Warning and USB emergency power",
+    "Finish": "Black"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 16,
+   "name": "RFID Card Reader with 10 Cards",
+   "slug": "rfid-card-reader-with-10-cards",
+   "sku": "HAS-RF-10",
+   "short_description": "Card entry for office doors, lifts and parking.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/rfid.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Access Control & Smart Door Locks",
+    "slug": "access-control-smart-locks",
+    "icon": "access"
+   },
+   "description": "<p>A simple way to control one door. Lost a card? Cancel it and issue a new one.</p><h3>Why choose it</h3><ul><li>Fast entry for busy doors</li><li>Extra cards available any time</li><li>Works with electric strikes and magnetic locks</li></ul>",
+   "specifications": {
+    "Card type": "125 kHz proximity",
+    "Cards included": "10",
+    "Read range": "Up to 8 cm",
+    "Working voltage": "12 V DC",
+    "Mounting": "Wall"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 15,
+   "name": "7 Inch Wired Video Door Phone",
+   "slug": "7-inch-wired-video-door-phone",
+   "sku": "HAS-VD-07",
+   "short_description": "Colour screen and gate camera for houses and flats.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/video.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Video Door Phone & Intercom Systems",
+    "slug": "video-door-phone-intercom",
+    "icon": "intercom"
+   },
+   "description": "<p>A dependable video door phone that needs no internet connection.</p><h3>Why choose it</h3><ul><li>Works without WiFi</li><li>Two-way talk with one button</li><li>Add a second screen upstairs</li></ul>",
+   "specifications": {
+    "Indoor monitor": "7 inch colour",
+    "Gate station": "Weatherproof with night vision",
+    "Wiring": "4-wire",
+    "Expandable": "Add a second monitor",
+    "Unlock": "Electric lock output"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 14,
+   "name": "Audio Intercom Set for Apartments",
+   "slug": "audio-intercom-set-for-apartments",
+   "sku": "HAS-AI-04",
+   "short_description": "Handset intercom for flats, guard rooms and offices.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/audio.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Video Door Phone & Intercom Systems",
+    "slug": "video-door-phone-intercom",
+    "icon": "intercom"
+   },
+   "description": "<p>Connects the guard room or main gate with each flat or office.</p><h3>Why choose it</h3><ul><li>Clear voice over long cable runs</li><li>Simple for guards and children to use</li><li>Can be extended to more flats</li></ul>",
+   "specifications": {
+    "Handsets": "4",
+    "Wiring": "2-wire",
+    "Unlock": "Door release button",
+    "Power": "220 V AC adapter"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 13,
+   "name": "15.6 Inch POS Touch Terminal",
+   "slug": "15-6-inch-pos-touch-terminal",
+   "sku": "HAS-POS-15",
+   "short_description": "All-in-one billing computer for shops and restaurants.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/pos.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "POS Systems",
+    "slug": "pos-systems",
+    "icon": "pos"
+   },
+   "description": "<p>A fanless billing terminal that handles long hours at a busy counter.</p><h3>Why choose it</h3><ul><li>Spill-resistant front</li><li>Works with most Windows billing software</li><li>Connects to printer, scanner and drawer</li></ul>",
+   "specifications": {
+    "Screen": "15.6 inch touch",
+    "Processor": "Intel quad core",
+    "Memory": "8 GB",
+    "Storage": "128 GB SSD",
+    "Ports": "USB, LAN, HDMI and cash drawer"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 12,
+   "name": "80 mm Thermal Receipt Printer",
+   "slug": "80-mm-thermal-receipt-printer",
+   "sku": "HAS-TP-80",
+   "short_description": "Fast receipts with automatic cutter. No ink needed.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/printer.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "POS Systems",
+    "slug": "pos-systems",
+    "icon": "pos"
+   },
+   "description": "<p>Prints customer receipts and kitchen orders quickly and quietly.</p><h3>Why choose it</h3><ul><li>No ink or ribbon to buy</li><li>Opens the cash drawer automatically</li><li>Use it at the counter or in the kitchen</li></ul>",
+   "specifications": {
+    "Paper width": "80 mm",
+    "Print speed": "200 mm per second",
+    "Cutter": "Automatic",
+    "Connection": "USB and LAN",
+    "Drawer port": "Yes"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 11,
+   "name": "2D Barcode Scanner",
+   "slug": "2d-barcode-scanner",
+   "sku": "HAS-BS-2D",
+   "short_description": "Reads barcodes and QR codes, even from a mobile screen.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/scanner.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "POS Systems",
+    "slug": "pos-systems",
+    "icon": "pos"
+   },
+   "description": "<p>Speeds up billing and stock counting. Plug it in and start scanning.</p><h3>Why choose it</h3><ul><li>Reads damaged and small labels</li><li>Works from a phone screen</li><li>Hands-free on its stand</li></ul>",
+   "specifications": {
+    "Reads": "1D and 2D codes, including QR",
+    "Connection": "USB cable",
+    "Stand": "Included",
+    "Setup": "Plug and play"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 10,
+   "name": "Heavy Duty Cash Drawer",
+   "slug": "heavy-duty-cash-drawer",
+   "sku": "HAS-CD-05",
+   "short_description": "Metal drawer with 5 note and 8 coin trays.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/drawer.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "POS Systems",
+    "slug": "pos-systems",
+    "icon": "pos"
+   },
+   "description": "<p>Opens by itself when a receipt prints, and locks with a key when the shop closes.</p><h3>Why choose it</h3><ul><li>Smooth steel rollers</li><li>Removable tray for quick handover</li><li>Fits under most counters</li></ul>",
+   "specifications": {
+    "Notes": "5 compartments",
+    "Coins": "8 compartments",
+    "Opening": "Automatic through receipt printer, or key",
+    "Body": "Steel"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 9,
+   "name": "Sliding Gate Motor 800 kg",
+   "slug": "sliding-gate-motor-800-kg",
+   "sku": "HAS-SG-800",
+   "short_description": "Complete motor set with 2 remotes and 4 m gear rack.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/sliding.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Automatic Gate & Barrier Systems",
+    "slug": "automatic-gate-barrier",
+    "icon": "gate"
+   },
+   "description": "<p>Automates a heavy sliding gate at a house, factory or warehouse.</p><h3>Why choose it</h3><ul><li>Opens from inside your car</li><li>Safety sensors stop the gate if something is in the way</li><li>Release it by key when there is no power</li></ul>",
+   "specifications": {
+    "Maximum gate weight": "800 kg",
+    "Mains supply": "220 V AC",
+    "Remotes": "2",
+    "Gear rack": "4 m included",
+    "Manual release": "Key, for power failure"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 8,
+   "name": "Swing Gate Motor Kit for Double Gate",
+   "slug": "swing-gate-motor-kit-for-double-gate",
+   "sku": "HAS-SW-02",
+   "short_description": "Two arms, control box and 2 remotes for a double-leaf gate.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/swing.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Automatic Gate & Barrier Systems",
+    "slug": "automatic-gate-barrier",
+    "icon": "gate"
+   },
+   "description": "<p>Quiet arms that open both leaves of a traditional gate. Suits most bungalows.</p><h3>Why choose it</h3><ul><li>Slow, gentle closing</li><li>Fits most existing gates</li><li>Add mobile app control later</li></ul>",
+   "specifications": {
+    "Gate type": "Double leaf",
+    "Maximum leaf": "3 m, 300 kg",
+    "Motor": "24 V DC",
+    "Remotes": "2",
+    "App control": "Optional WiFi module"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 7,
+   "name": "Automatic Boom Barrier with 4 m Arm",
+   "slug": "automatic-boom-barrier-with-4-m-arm",
+   "sku": "HAS-BB-04",
+   "short_description": "Vehicle barrier for parking, offices and housing societies.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/boom.webp",
+    "/catalogue/barrier.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Automatic Gate & Barrier Systems",
+    "slug": "automatic-gate-barrier",
+    "icon": "gate"
+   },
+   "description": "<p>Controls vehicle entry at busy points and can work with RFID tags or cards.</p><h3>Why choose it</h3><ul><li>Made for heavy daily use</li><li>Links to card readers and cameras</li><li>Arm can be raised by hand in a power failure</li></ul>",
+   "specifications": {
+    "Arm length": "4 m",
+    "Opening time": "3 seconds",
+    "Mains supply": "220 V AC",
+    "Control": "Remote, push button or card reader",
+    "Safety": "Reverses if the arm touches a vehicle"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 6,
+   "name": "Remote Control for Gate Motor",
+   "slug": "remote-control-for-gate-motor",
+   "sku": "HAS-GR-04",
+   "short_description": "4 button remote for sliding gates, swing gates and barriers.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/remote.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Automatic Gate & Barrier Systems",
+    "slug": "automatic-gate-barrier",
+    "icon": "gate"
+   },
+   "description": "<p>An extra or replacement remote for the gate motor you already have. Tell us your motor model so we match the right one.</p><h3>Why choose it</h3><ul><li>Open the gate from inside your car</li><li>One remote can control more than one gate</li><li>Spare remotes for family and staff</li></ul>",
+   "specifications": {
+    "Buttons": "4",
+    "Works with": "Sliding motors, swing motors and boom barriers",
+    "Range": "Depends on the receiver and site",
+    "Setup": "Paired by our team or on delivery"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 5,
+   "name": "PoE Network Switch",
+   "slug": "poe-network-switch",
+   "sku": "HAS-SW-01",
+   "short_description": "Connects and powers IP cameras over the network cable.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/sw.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Networking & Structured Cabling",
+    "slug": "networking-structured-cabling",
+    "icon": "network"
+   },
+   "description": "<p>Run IP cameras and WiFi units without a power socket at each one.</p><h3>Why choose it</h3><ul><li>One cable for power and data</li><li>No configuration needed</li><li>Neat, labelled installation available</li></ul>",
+   "specifications": {
+    "Ports": "8, 16 or 24",
+    "PoE": "Yes, for IP cameras and access points",
+    "Setup": "Plug and play",
+    "Mounting": "Desktop or rack"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": true
+  },
+  {
+   "id": 4,
+   "name": "Cat6 Network Cable with RJ45 Connectors",
+   "slug": "cat6-network-cable-with-rj45-connectors",
+   "sku": "HAS-C6-01",
+   "short_description": "Patch leads, coils and full boxes for LAN and IP cameras.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/cable.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Networking & Structured Cabling",
+    "slug": "networking-structured-cabling",
+    "icon": "network"
+   },
+   "description": "<p>Reliable cable for offices, IP cameras and access points.</p><h3>Why choose it</h3><ul><li>Supports Gigabit speed over 100 m</li><li>Made to the length you need</li><li>Installation available</li></ul>",
+   "specifications": {
+    "Category": "Cat6 UTP",
+    "Lengths": "Patch leads, 90 feet coil or 305 m box",
+    "Connectors": "RJ45"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 3,
+   "name": "Dual Band WiFi 6 Router",
+   "slug": "dual-band-wifi-6-router",
+   "sku": "HAS-WR-06",
+   "short_description": "Strong WiFi for homes, shops and offices.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/wifi.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Networking & Structured Cabling",
+    "slug": "networking-structured-cabling",
+    "icon": "network"
+   },
+   "description": "<p>Connects your phones, laptops and camera recorder to the internet. We can place it and set it up for the best coverage.</p><h3>Why choose it</h3><ul><li>Many users without slowing down</li><li>Separate WiFi for guests</li><li>Setup by our team available</li></ul>",
+   "specifications": {
+    "Standard": "WiFi 6, dual band",
+    "Ports": "WAN and LAN",
+    "Antennas": "External",
+    "Setup": "Available on delivery"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 2,
+   "name": "Network and Server Rack",
+   "slug": "network-and-server-rack",
+   "sku": "HAS-RK-01",
+   "short_description": "Cabinet for switches, NVR, servers and patch panels.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/rack.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "Networking & Structured Cabling",
+    "slug": "networking-structured-cabling",
+    "icon": "network"
+   },
+   "description": "<p>Keeps your network and CCTV recorder safe, cool and organised.</p><h3>Why choose it</h3><ul><li>Protects the recorder from tampering</li><li>Keeps cables tidy and labelled</li><li>Size matched to your equipment</li></ul>",
+   "specifications": {
+    "Sizes": "Wall mount and floor standing",
+    "Width": "19 inch standard",
+    "Cabling": "Patching and cable management available"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:21.000000Z",
+   "featured": false
+  },
+  {
+   "id": 1,
+   "name": "Building Management System",
+   "slug": "building-management-system",
+   "sku": "HAS-BMS",
+   "short_description": "Monitor lighting, HVAC, power and security from one screen.",
+   "price": null,
+   "stock_status": "in_stock",
+   "purchasable": false,
+   "images": [
+    "/catalogue/bms.webp"
+   ],
+   "brand": null,
+   "category": {
+    "name": "BMS & Smart Building / ELV Solutions",
+    "slug": "bms-smart-building-elv",
+    "icon": "building"
+   },
+   "description": "<p>We survey your building, list what can be connected and quote for the right scale.</p><h3>Why choose it</h3><ul><li>See faults before tenants complain</li><li>Find where energy is wasted</li><li>Expand floor by floor</li></ul>",
+   "specifications": {
+    "Monitors": "Lighting, HVAC, pumps, generators and energy",
+    "Integrates": "CCTV, fire alarm and access control",
+    "Access": "Control room and web",
+    "Scope": "Design, installation and commissioning"
+   },
+   "meta_title": null,
+   "meta_description": null,
+   "updated_at": "2026-12-27T13:49:20.000000Z",
+   "featured": true
+  }
+ ]
+}

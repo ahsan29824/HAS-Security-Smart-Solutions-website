@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getCategories } from "@/lib/api";
-import { generalWhatsapp, site } from "@/lib/site";
+import { generalWhatsapp, noBackend, site } from "@/lib/site";
 import { navLinks } from "./header";
 import { Icon, Logo, WhatsAppIcon } from "./icons";
 import { Reveal } from "./reveal";
@@ -40,7 +40,7 @@ export async function Footer() {
             <p className="mt-5 max-w-xs">{site.tagline}. We supply, install and maintain security systems across Karachi.</p>
           </div>
           <FooterList title="Categories" links={categories.map((c) => ({ href: `/category/${c.slug}`, label: c.name }))} />
-          <FooterList title="Pages" links={[...navLinks, { href: "/account", label: "My account" }]} />
+          <FooterList title="Pages" links={noBackend ? navLinks : [...navLinks, { href: "/account", label: "My account" }]} />
           <div>
             <FooterTitle>Contact</FooterTitle>
             <address className="mt-5 space-y-4 not-italic">
