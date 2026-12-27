@@ -32,6 +32,8 @@ use Filament\Actions\Testing\TestAction;
 use Filament\Auth\Pages\Login;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Notification;
@@ -531,5 +533,35 @@ class ShopTest extends TestCase
         Livewire::test(ShopSettings::class)->assertFormSet(['show_prices' => false])->fillForm(['show_prices' => true])->call('save')->assertNotified();
         $this->getJson("/api/v1/products/{$product->slug}")->assertJsonPath('data.price', $product->price)->assertJsonPath('data.purchasable', true);
         $this->getJson('/api/v1/filters')->assertJsonPath('data.prices', true);
+    }
+
+    public function test_the_setup_link_creates_the_first_admin_only_once(): void
+    {
+        User::where('is_admin', true)->delete();
+        Artisan::call('admin:link', ['email' => 'owner@example.test']);
+        $link = trim(Artisan::output());
+        $form = ['password' => 'owner-password', 'password_confirmation' => 'owner-password'];
+
+        $this->get('/setup/admin?email=owner@example.test')->assertForbidden();
+        $this->post(str_replace('owner', 'thief', $link), $form)->assertForbidden();
+        $this->get($link)->assertOk()->assertSee('owner@example.test');
+        $this->post($link, ['password' => 'short', 'password_confirmation' => 'short'])->assertSessionHasErrors('password');
+        $this->assertSame(0, User::where('is_admin', true)->count());
+
+        $this->post($link, $form)->assertRedirect('/admin/login');
+        $this->assertTrue(Hash::check('owner-password', User::firstWhere('email', 'owner@example.test')->password));
+        $this->get($link)->assertNotFound();
+        $this->post($link, $form)->assertNotFound();
+        $this->artisan('admin:link', ['email' => 'second@example.test'])->assertFailed();
+    }
+
+    public function test_the_setup_link_expires(): void
+    {
+        User::where('is_admin', true)->delete();
+        Artisan::call('admin:link', ['email' => 'owner@example.test']);
+        $link = trim(Artisan::output());
+
+        $this->travel(25)->hours();
+        $this->get($link)->assertForbidden();
     }
 }
