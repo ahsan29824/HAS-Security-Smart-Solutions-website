@@ -2,9 +2,11 @@
 
 namespace App\Console\Commands;
 
+use App\Http\Controllers\AdminSetupController;
 use App\Models\User;
 use Illuminate\Console\Command;
-use Illuminate\Support\Facades\URL;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Str;
 
 class AdminSetupLink extends Command
 {
@@ -20,7 +22,9 @@ class AdminSetupLink extends Command
             return self::FAILURE;
         }
 
-        $this->line(rtrim(config('app.url'), '/').URL::temporarySignedRoute('admin.setup', now()->addDay(), ['email' => $this->argument('email')], absolute: false));
+        $token = Str::random(40);
+        Cache::put(AdminSetupController::cacheKey($token), $this->argument('email'), now()->addDay());
+        $this->line(route('admin.setup', $token));
 
         return self::SUCCESS;
     }

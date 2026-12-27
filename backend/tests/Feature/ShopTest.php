@@ -542,8 +542,8 @@ class ShopTest extends TestCase
         $link = trim(Artisan::output());
         $form = ['password' => 'owner-password', 'password_confirmation' => 'owner-password'];
 
-        $this->get('/setup/admin?email=owner@example.test')->assertForbidden();
-        $this->post(str_replace('owner', 'thief', $link), $form)->assertForbidden();
+        $this->get('/setup/wrong-token')->assertNotFound();
+        $this->post($link.'x', $form)->assertNotFound();
         $this->get($link)->assertOk()->assertSee('owner@example.test');
         $this->post($link, ['password' => 'short', 'password_confirmation' => 'short'])->assertSessionHasErrors('password');
         $this->assertSame(0, User::where('is_admin', true)->count());
@@ -562,6 +562,6 @@ class ShopTest extends TestCase
         $link = trim(Artisan::output());
 
         $this->travel(25)->hours();
-        $this->get($link)->assertForbidden();
+        $this->get($link)->assertNotFound();
     }
 }
