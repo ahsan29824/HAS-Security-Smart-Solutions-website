@@ -1,0 +1,8 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "database", "runtimeExecutable": "C:/Program Files/MySQL/MySQL Server 8.4/bin/mysqld.exe", "runtimeArgs": ["--defaults-file=D:/Hasan Security Website/.local/my.ini", "--console"], "port": 3307},
+    {"name": "storefront", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "frontend", "run", "dev"], "port": 3000},
+    {"name": "backend", "runtimeExecutable": "php", "runtimeArgs": ["-d", "zend_extension=opcache", "-d", "opcache.enable_cli=1", "-d", "opcache.revalidate_freq=0", "-d", "opcache.memory_consumption=256", "-d", "opcache.max_accelerated_files=30000", "-d", "max_execution_time=120", "-S", "localhost:8000", "-t", "backend/public", "deploy/dev-server.php"], "port": 8000}
+  ]
+}

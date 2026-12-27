@@ -1,0 +1,15 @@
+# Copy to /etc/systemd/system/has-storefront.service
+[Unit]
+Description=HAS Security storefront
+After=network.target mysql.service nginx.service
+
+[Service]
+WorkingDirectory=/var/www/has-security/frontend
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npx next start -H 127.0.0.1 -p 3000
+Restart=always
+User=www-data
+Environment=HOME=/tmp
+
+[Install]
+WantedBy=multi-user.target
