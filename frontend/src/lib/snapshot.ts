@@ -14,6 +14,7 @@ function search(query: URLSearchParams): Paginated<Product> {
   const found = inCategory(query.get("category")).filter((p) =>
     (brands.length === 0 || (p.brand && brands.includes(p.brand.slug))) &&
     (query.get("featured") !== "1" || p.featured) &&
+    (query.get("in_stock") !== "1" || p.stock_status === "in_stock") &&
     words.every((w) => [p.name, p.sku, p.short_description, p.brand?.name, p.category.name].some((text) => text?.toLowerCase().includes(w))));
   const size = Math.min(Math.max(Number(query.get("per_page")) || 12, 1), 48);
   const page = Math.max(Math.floor(Number(query.get("page"))) || 1, 1);

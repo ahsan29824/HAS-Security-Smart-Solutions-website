@@ -1,0 +1,72 @@
+import Image from "next/image";
+import Link from "next/link";
+import { PageIntro } from "@/components/page-parts";
+import { Reveal } from "@/components/reveal";
+import { getCategories, getFilters } from "@/lib/api";
+import { categoryPhoto } from "@/lib/category-photo";
+import { pageMeta } from "@/lib/meta";
+
+export const metadata = pageMeta({
+  title: "Security Brands We Supply in Karachi",
+  description: "Hikvision and Dahua cameras in the online shop, with Bosch and EZVIZ equipment on request. See what we supply from each brand in Karachi.",
+  path: "/brands",
+});
+
+const about: Record<string, { text: string; photo: string }> = {
+  hikvision: { text: "Bullet and dome cameras, recorders and complete camera packages.", photo: "colorvu" },
+  dahua: { text: "IP camera packages with recorder, wiring and setup.", photo: "" },
+};
+const onRequest = [
+  { name: "Bosch", text: "Conference and discussion systems, and public address.", photo: "discuss" },
+  { name: "EZVIZ", text: "Wi-Fi and battery cameras for the home.", photo: "ezviz" },
+];
+
+const card = "group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white transition-shadow duration-300 hover:shadow-lg hover:shadow-coal-950/10";
+
+function Card({ name, text, note, photo, href }: { name: string; text: string; note: string; photo: string; href: string }) {
+  const banner = photo.startsWith("/deck/");
+  return (
+    <Link href={href} className={card}>
+      <span className="relative block aspect-[16/10] overflow-hidden border-b border-line bg-[#f5f5f4]">
+        <Image src={photo} alt="" fill sizes="(min-width: 1024px) 400px, (min-width: 640px) 48vw, 94vw" className={`transition-transform duration-700 ease-soft group-hover:scale-104 ${banner ? "object-cover object-[92%_50%]" : "object-contain p-6 mix-blend-multiply"}`} />
+      </span>
+      <span className="flex flex-1 flex-col p-5 sm:p-6">
+        <span className="font-display text-2xl font-semibold">{name}</span>
+        <span className="mt-1.5 text-steel">{text}</span>
+        <span className="mt-auto pt-4 font-medium underline underline-offset-4">{note}</span>
+      </span>
+    </Link>
+  );
+}
+
+export default async function BrandsPage() {
+  const [{ brands }, categories] = await Promise.all([getFilters(), getCategories()]);
+  return (
+    <>
+      <PageIntro title="Brands" text="Names we supply and install. Buy them in the shop, or ask us for a price." trail={[{ name: "Brands", href: "/brands" }]} photo="bullet" />
+      <div className="shell-wide">
+        <Reveal className="grid gap-4 pt-5 sm:grid-cols-2 sm:gap-5 lg:gap-6 xl:grid-cols-4">
+          {[...brands].sort((a, b) => b.products_count - a.products_count).map((b) => {
+            const { text, photo } = about[b.slug] ?? { text: "Available in our online shop.", photo: "" };
+            return <Card key={b.slug} name={b.name} text={text} note={`${b.products_count} ${b.products_count === 1 ? "product" : "products"} in the shop`} photo={photo ? `/deck/${photo}-wide.webp` : b.slug === "dahua" ? "/catalogue/dahuacams.webp" : "/cutouts/kit.webp"} href={`/shop?brand=${b.slug}`} />;
+          })}
+          {onRequest.map((b) => <Card key={b.name} name={b.name} text={b.text} note="Ask for a price" photo={`/deck/${b.photo}-wide.webp`} href={`/contact?interest=${encodeURIComponent(`${b.name} products`)}`} />)}
+        </Reveal>
+        <section className="pt-10 lg:pt-16">
+          <h2 className="text-2xl sm:text-3xl">Shop by type instead</h2>
+          <p className="mt-2 max-w-[70ch] text-steel">For alarms, locks, gates and POS we choose the make that fits your site and budget.</p>
+          <ul className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            {categories.map((c) => (
+              <li key={c.id}>
+                <Link href={`/category/${c.slug}`} className="group panel flex h-full items-center gap-3 p-3.5 leading-snug transition-colors duration-200 hover:border-graphite max-sm:flex-col max-sm:text-center sm:gap-4">
+                  <Image src={categoryPhoto(c.icon)} alt="" width={128} height={128} className="size-16 shrink-0 object-contain transition-transform duration-500 ease-soft group-hover:scale-108" />
+                  <span className="text-copy font-medium">{c.name}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </>
+  );
+}

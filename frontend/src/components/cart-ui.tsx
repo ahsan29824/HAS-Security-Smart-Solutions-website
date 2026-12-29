@@ -9,16 +9,16 @@ import { rupees } from "@/lib/site";
 import { Icon } from "./icons";
 
 export function CartButton() {
-  const { count } = useCart();
+  const { count, subtotal } = useCart();
   return (
     <button type="button" onClick={cart.open} aria-label={`Open cart, ${count} ${count === 1 ? "item" : "items"}`} className="group flex items-center gap-3 text-left">
       <span className="round-icon">
         <Icon name="cart" />
-        {count > 0 && <span key={count} className="cart-pop absolute -top-1 -right-1 grid h-5 min-w-5 place-items-center rounded-full bg-navy-900 px-1 text-xs font-semibold text-white">{count}</span>}
+        <span key={count} className="cart-pop count-badge">{count}</span>
       </span>
-      <span className="hidden text-sm leading-snug lg:block">
-        <span className="block text-steel">My cart</span>
-        <span className="block font-semibold tabular-nums">{count === 0 ? "Empty" : `${count} ${count === 1 ? "item" : "items"}`}</span>
+      <span className="hidden leading-snug xl:block">
+        <span className="block">My Cart</span>
+        <span className="block text-sm text-steel tabular-nums">{rupees(subtotal)}</span>
       </span>
     </button>
   );
@@ -26,7 +26,7 @@ export function CartButton() {
 
 export function QuantityInput({ value, onChange, label }: { value: number; onChange: (n: number) => void; label: string }) {
   return (
-    <div className="inline-flex items-center rounded-lg border border-[#8a99ae]" role="group" aria-label={`Quantity of ${label}`}>
+    <div className="inline-flex items-center rounded-lg border border-[#8c9393]" role="group" aria-label={`Quantity of ${label}`}>
       <button type="button" aria-label="One less" disabled={value <= 1} onClick={() => onChange(value - 1)} className="grid size-10 place-items-center disabled:opacity-40"><Icon name="minus" className="size-4" /></button>
       <span className="min-w-8 text-center font-semibold tabular-nums" aria-live="polite">{value}</span>
       <button type="button" aria-label="One more" disabled={value >= MAX_QUANTITY} onClick={() => onChange(value + 1)} className="grid size-10 place-items-center disabled:opacity-40"><Icon name="plus" className="size-4" /></button>
@@ -67,7 +67,7 @@ export function CartDrawer() {
   useEffect(() => cart.close(), [pathname]);
 
   return (
-    <dialog ref={dialog} aria-labelledby="cart-title" onClose={cart.close} onClick={(e) => e.target === e.currentTarget && cart.close()} className="drawer m-0 ml-auto h-dvh max-h-none w-[min(27rem,100vw)] max-w-none bg-white backdrop:bg-navy-950/60">
+    <dialog ref={dialog} aria-labelledby="cart-title" onClose={cart.close} onClick={(e) => e.target === e.currentTarget && cart.close()} className="drawer m-0 ml-auto h-dvh max-h-none w-[min(27rem,100vw)] max-w-none bg-white backdrop:bg-coal-950/60">
       <div className="flex h-full flex-col">
         <div className="flex items-center justify-between border-b border-line py-3 pr-3 pl-5">
           <h2 id="cart-title" className="text-xl">Your cart</h2>
@@ -76,7 +76,7 @@ export function CartDrawer() {
         {items.length === 0 ? (
           <div className="p-5">
             <p>Your cart is empty.</p>
-            <Link href="/shop" onClick={cart.close} className="btn-navy mt-4">Shop products</Link>
+            <Link href="/shop" onClick={cart.close} className="btn-dark mt-4">Shop products</Link>
           </div>
         ) : (
           <>
@@ -86,7 +86,7 @@ export function CartDrawer() {
               <p className="mt-1 text-copy text-steel">We confirm delivery and installation charges by phone.</p>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <Link href="/cart" className="btn-line">View cart</Link>
-                <Link href="/checkout" className="btn-gold">Checkout</Link>
+                <Link href="/checkout" className="btn-dark">Checkout</Link>
               </div>
             </div>
           </>

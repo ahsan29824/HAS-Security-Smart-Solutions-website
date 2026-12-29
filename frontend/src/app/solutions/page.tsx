@@ -34,7 +34,7 @@ export default async function SolutionsPage() {
         {categories.map((c, i) => (
           <Reveal key={c.id}>
             <section id={c.slug} className={`group grid overflow-hidden rounded-3xl border border-line ${i % 2 ? "lg:grid-cols-[3fr_2fr]" : "lg:grid-cols-[2fr_3fr]"}`}>
-              <div className={`grid place-items-center bg-[#f4f5f7] p-8 ${i % 2 ? "lg:order-last" : ""}`}>
+              <div className={`grid place-items-center bg-[#f5f5f4] p-8 ${i % 2 ? "lg:order-last" : ""}`}>
                 <Image src={categoryPhoto(c.icon)} alt={`${c.name}, installed by ${site.name}`} width={480} height={380} className="h-40 w-full object-contain transition-transform duration-700 ease-soft group-hover:scale-105 sm:h-60" />
               </div>
               <div className="p-6 sm:p-10">
@@ -42,11 +42,11 @@ export default async function SolutionsPage() {
                 <p className="mt-3 max-w-[60ch] text-steel">{c.description}</p>
                 {c.includes.length > 0 && (
                   <ul className="mt-5 grid gap-x-8 gap-y-2.5 md:grid-cols-2">
-                    {c.includes.map((x) => <li key={x} className="flex items-start gap-2.5 leading-snug"><span className="mt-px grid size-5 shrink-0 place-items-center rounded-full bg-gold-bright"><Icon name="check" className="size-3" /></span>{x}</li>)}
+                    {c.includes.map((x) => <li key={x} className="flex items-start gap-2.5 leading-snug"><span className="mt-px grid size-5 shrink-0 place-items-center rounded-full bg-silver"><Icon name="check" className="size-3" /></span>{x}</li>)}
                   </ul>
                 )}
                 <div className="mt-7 flex flex-wrap gap-3">
-                  <Link href={`/contact?interest=${encodeURIComponent(c.name)}`} className="btn-navy">Get free quote</Link>
+                  <Link href={`/contact?interest=${encodeURIComponent(c.name)}`} className="btn-dark">Get free quote</Link>
                   <Link href={`/category/${c.slug}`} className="btn-line">Shop products</Link>
                 </div>
               </div>

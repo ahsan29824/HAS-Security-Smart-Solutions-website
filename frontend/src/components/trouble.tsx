@@ -10,7 +10,7 @@ export function Trouble({ retry }: { retry: () => void }) {
         Try again in a moment. To order right now, call <a href={`tel:${site.phoneIntl}`} className="font-semibold whitespace-nowrap text-link underline underline-offset-4">{site.phone}</a> or send us a WhatsApp message.
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <button type="button" onClick={retry} className="btn-navy">Try again</button>
+        <button type="button" onClick={retry} className="btn-dark">Try again</button>
         <a href={generalWhatsapp} target="_blank" rel="noopener" className="btn-line"><WhatsAppIcon className="size-5 text-[#128c4a]" />Chat on WhatsApp</a>
       </div>
     </div>

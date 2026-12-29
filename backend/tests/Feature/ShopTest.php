@@ -95,6 +95,12 @@ class ShopTest extends TestCase
         $range = $this->getJson('/api/v1/products?min_price=5000&max_price=20000&per_page=48')->collect('data')->pluck('price');
         $this->assertNotEmpty($range);
         $this->assertTrue($range->every(fn ($p) => $p >= 5000 && $p <= 20000));
+
+        $soldOut = Product::first();
+        $soldOut->update(['stock_status' => 'out_of_stock']);
+        $listed = $this->getJson('/api/v1/products?in_stock=1&per_page=48')->assertOk()->collect('data');
+        $this->assertNotEmpty($listed);
+        $this->assertNotContains($soldOut->id, $listed->pluck('id'));
     }
 
     public function test_hidden_products_and_categories_are_not_public(): void

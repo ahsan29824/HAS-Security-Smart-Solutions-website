@@ -28,7 +28,7 @@ export default async function AboutPage() {
       <PageIntro title="About HAS Security" text={`${site.taglineUrdu}. One team for your cameras, alarms, doors, gates and network.`} trail={[{ name: "About us", href: "/about" }]} photo="kit" />
       <div className="shell grid items-center gap-10 pt-12 lg:grid-cols-2 lg:gap-16 lg:pt-20">
         <div className="relative pb-10 pl-6 sm:pl-10">
-          <span className="absolute bottom-0 left-0 h-3/4 w-2/3 rounded-3xl bg-gold-bright" />
+          <span className="absolute bottom-0 left-0 h-3/4 w-2/3 rounded-3xl bg-silver" />
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl"><Image src="/banners/cctv.webp" alt="Two CCTV cameras on an outside wall" fill sizes="(min-width: 1024px) 560px, 92vw" className="object-cover object-[80%_30%]" /></div>
         </div>
         <div>
@@ -39,19 +39,19 @@ export default async function AboutPage() {
             <p>Buy equipment here and fit it yourself, or let us do the full job from survey to handover.</p>
           </div>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/solutions" className="btn-navy">See what we install</Link>
+            <Link href="/solutions" className="btn-dark">See what we install</Link>
             <a href={`tel:${site.phoneIntl}`} className="btn-line"><Icon name="phone" />{site.phone}</a>
           </div>
         </div>
       </div>
 
-      <section className="mt-14 bg-navy-900 py-12 text-white lg:mt-24 lg:py-18">
+      <section className="mt-14 bg-coal-900 py-12 text-white lg:mt-24 lg:py-18">
         <div className="shell">
           <h2 className="text-2xl sm:text-3xl">What you can expect from us</h2>
           <Reveal className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {promises.map((p) => (
               <div key={p.title}>
-                <span className="grid size-13 place-items-center rounded-full bg-gold-bright text-navy-950"><Icon name={p.icon} className="size-6" /></span>
+                <span className="grid size-13 place-items-center rounded-full bg-silver text-coal-950"><Icon name={p.icon} className="size-6" /></span>
                 <h3 className="mt-4 text-lg">{p.title}</h3>
                 <p className="mt-1.5 text-white/75">{p.text}</p>
               </div>
@@ -64,7 +64,7 @@ export default async function AboutPage() {
         <h2 className="text-2xl sm:text-3xl">What we work with</h2>
         <Reveal className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {categories.map((c) => (
-            <Link key={c.id} href={`/solutions#${c.slug}`} className="group flex flex-col items-center gap-3 rounded-2xl bg-[#f4f5f7] p-4 text-center text-copy leading-snug font-medium transition-colors duration-300 hover:bg-[#eceff4] sm:p-6 sm:text-base">
+            <Link key={c.id} href={`/solutions#${c.slug}`} className="group flex flex-col items-center gap-3 rounded-2xl bg-[#f5f5f4] p-4 text-center text-copy leading-snug font-medium transition-colors duration-300 hover:bg-[#eceeee] sm:p-6 sm:text-base">
               <Image src={categoryPhoto(c.icon)} alt="" width={200} height={160} className="h-24 w-full object-contain transition-transform duration-500 ease-soft group-hover:scale-105 sm:h-28" />{c.name}
             </Link>
           ))}

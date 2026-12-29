@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Api;
 
+use App\Enums\StockStatus;
 use App\Http\Controllers\Controller;
 use App\Http\Resources\CategoryResource;
 use App\Http\Resources\ProductResource;
@@ -32,6 +33,7 @@ class CatalogController extends Controller
             'max_price' => ['nullable', 'integer', 'min:0'],
             'sort' => ['nullable', 'in:newest,price_asc,price_desc'],
             'featured' => ['nullable', 'boolean'],
+            'in_stock' => ['nullable', 'boolean'],
             'per_page' => ['nullable', 'integer', 'between:1,48'],
             'page' => ['nullable', 'integer', 'min:1'],
         ]);
@@ -47,7 +49,8 @@ class CatalogController extends Controller
             ->when($filters['brand'] ?? null, fn ($q, $slugs) => $q->whereHas('brand', fn ($b) => $b->whereIn('slug', explode(',', $slugs))))
             ->when($filters['min_price'] ?? null, fn ($q, $min) => $q->where('price', '>=', $min))
             ->when($filters['max_price'] ?? null, fn ($q, $max) => $q->where('price', '<=', $max))
-            ->when($request->boolean('featured'), fn ($q) => $q->where('is_featured', true));
+            ->when($request->boolean('featured'), fn ($q) => $q->where('is_featured', true))
+            ->when($request->boolean('in_stock'), fn ($q) => $q->where('stock_status', StockStatus::InStock));
 
         match ($filters['sort'] ?? 'newest') {
             // Products without a price go last in both directions.

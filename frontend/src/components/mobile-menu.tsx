@@ -7,6 +7,7 @@ import { useEffect, useRef } from "react";
 import { categoryPhoto } from "@/lib/category-photo";
 import type { Category } from "@/lib/types";
 import { Icon } from "./icons";
+import { SearchBox } from "./search-box";
 
 type Props = { categories: Category[] };
 
@@ -17,14 +18,15 @@ export function MobileMenu({ categories, links }: Props & { links: { href: strin
 
   return (
     <div className="lg:hidden">
-      <button type="button" aria-label="Open menu" onClick={() => dialog.current?.showModal()} className="grid size-10 place-items-center rounded-full bg-navy-900 text-white sm:size-11"><Icon name="menu" /></button>
-      <dialog ref={dialog} aria-label="Menu" onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()} className="drawer m-0 ml-auto h-dvh max-h-none w-[min(22rem,88vw)] max-w-none overflow-y-auto bg-white backdrop:bg-navy-950/60">
+      <button type="button" aria-label="Open menu" onClick={() => dialog.current?.showModal()} className="grid size-10 place-items-center sm:size-11"><Icon name="menu" /></button>
+      <dialog ref={dialog} aria-label="Menu" onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()} className="drawer m-0 ml-auto h-dvh max-h-none w-[min(22rem,88vw)] max-w-none overflow-y-auto bg-white backdrop:bg-coal-950/60">
         <div className="p-5">
           <div className="flex items-center justify-between">
             <span className="font-display text-xl font-semibold">Menu</span>
             <button type="button" aria-label="Close menu" onClick={() => dialog.current?.close()} className="grid size-11 place-items-center"><Icon name="close" /></button>
           </div>
-          <nav aria-label="Mobile" className="mt-2">
+          <div className="mt-3" onSubmit={() => dialog.current?.close()}><SearchBox /></div>
+          <nav aria-label="Mobile" className="mt-3">
             {links.map((l) => <Link key={l.href} href={l.href} onClick={() => dialog.current?.close()} className="block border-b border-line py-3 text-lg font-medium">{l.label}</Link>)}
             <p className="mt-6 mb-1 font-display text-lg font-semibold">Categories</p>
             {categories.map((c) => (

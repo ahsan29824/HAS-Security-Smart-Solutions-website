@@ -27,7 +27,6 @@ async function catalog<T>(path: string): Promise<T | null> {
 const list = async <T>(path: string) => (await catalog<{ data: T[] }>(path))?.data ?? [];
 
 export const getCategories = () => list<Category>("/categories");
-export const getFeatured = () => list<Product>("/products?featured=1&per_page=8");
 export const getRelated = (slug: string) => list<Product>(`/products/${encodeURIComponent(slug)}/related`);
 
 export const getProduct = async (slug: string) =>

@@ -13,6 +13,8 @@ const paths: Record<string, React.ReactNode> = {
   pin: <><path d="M12 21s7-6 7-11.5a7 7 0 0 0-14 0C5 15 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></>,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7" /></>,
   cart: <><path d="M2.5 4H5l2.5 11.5h10.5L20.5 7H6" /><circle cx="9" cy="19.5" r="1.5" /><circle cx="16.5" cy="19.5" r="1.5" /></>,
+  heart: <path d="M12 20.5C6 16 3 12.7 3 9.2A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 9 2.2c0 3.5-3 6.8-9 11.3z" />,
+  list: <path d="M4 6h16M4 12h16M4 18h16" />,
   search: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></>,
   menu: <path d="M4 6h16M4 12h16M4 18h16" />,
   close: <path d="M5 5l14 14M19 5 5 19" />,
