@@ -143,70 +143,70 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision AE-DF3201-4GBOX(4G & GPS) Box for Dashcams",
-"sku":"AE-DF3201-4GBOX(4G & GPS)",
-"short":"Box for Dashcams. From Hikvision.",
-"intro":"Hikvision AE-DF3201-4GBOX(4G & GPS) Box for Dashcams. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision C200S Touch Screen Dashcam",
+"sku":"C200S",
+"short":"Touch Screen Dashcam. From Hikvision.",
+"intro":"Hikvision C200S Touch Screen Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"AE-DF3201-4GBOX(4G & GPS)",
-"Type":"Box for Dashcams"
+"Model":"C200S",
+"Type":"Touch Screen Dashcam"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision AE-DF3201-BOX (GPS only) For C8 Pro Dashcam",
-"sku":"AE-DF3201-BOX (GPS only)",
-"short":"For C8 Pro Dashcam. From Hikvision.",
-"intro":"Hikvision AE-DF3201-BOX (GPS only) For C8 Pro Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision C6PRO C6 Pro ADAS Dashcam with GPS",
+"sku":"C6PRO",
+"short":"C6 Pro ADAS Dashcam with GPS. From Hikvision.",
+"intro":"Hikvision C6PRO C6 Pro ADAS Dashcam with GPS. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"AE-DF3201-BOX (GPS only)",
-"Type":"For C8 Pro Dashcam"
+"Model":"C6PRO",
+"Type":"C6 Pro ADAS Dashcam with GPS"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5 Dashcam accessory",
-"sku":"AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5",
-"short":"Dashcam accessory. From Hikvision.",
-"intro":"Hikvision AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5 Dashcam accessory. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision C6S 4K ADAS Dashcam with GPS",
+"sku":"C6S",
+"short":"4K ADAS Dashcam with GPS. From Hikvision.",
+"intro":"Hikvision C6S 4K ADAS Dashcam with GPS. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5",
-"Type":"Dashcam accessory"
+"Model":"C6S",
+"Type":"4K ADAS Dashcam with GPS"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
-"sku":"AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
-"short":"Dashcam Hardwire Kit Micro-USB. From Hikvision.",
-"intro":"Hikvision AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision C8PRO 3.5K C8 Pro 3.5K Wide Angle ADAS Dashcam",
+"sku":"C8PRO 3.5K",
+"short":"C8 Pro 3.5K Wide Angle ADAS Dashcam. From Hikvision.",
+"intro":"Hikvision C8PRO 3.5K C8 Pro 3.5K Wide Angle ADAS Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
-"Type":"Dashcam Hardwire Kit Micro-USB"
+"Model":"C8PRO 3.5K",
+"Type":"C8 Pro 3.5K Wide Angle ADAS Dashcam"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
-"sku":"AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
-"short":"Dashcam Hardwire Kit Type-C. From Hikvision.",
-"intro":"Hikvision AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision C8PRO 4K C8 Pro 4K ADAS Dashcam",
+"sku":"C8PRO 4K",
+"short":"C8 Pro 4K ADAS Dashcam. From Hikvision.",
+"intro":"Hikvision C8PRO 4K C8 Pro 4K ADAS Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
-"Type":"Dashcam Hardwire Kit Type-C"
+"Model":"C8PRO 4K",
+"Type":"C8 Pro 4K ADAS Dashcam"
 },
 "discontinued":false
 },
@@ -395,42 +395,42 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision C200S Touch Screen Dashcam",
-"sku":"C200S",
-"short":"Touch Screen Dashcam. From Hikvision.",
-"intro":"Hikvision C200S Touch Screen Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision D1 Dashcam 1080P Wi-Fi",
+"sku":"D1",
+"short":"Dashcam 1080P Wi-Fi. From Hikvision.",
+"intro":"Hikvision D1 Dashcam 1080P Wi-Fi. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"C200S",
-"Type":"Touch Screen Dashcam"
+"Model":"D1",
+"Type":"Dashcam 1080P Wi-Fi"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision C6PRO C6 Pro ADAS Dashcam with GPS",
-"sku":"C6PRO",
-"short":"C6 Pro ADAS Dashcam with GPS. From Hikvision.",
-"intro":"Hikvision C6PRO C6 Pro ADAS Dashcam with GPS. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision D1Pro D1 Pro 2K Dashcam",
+"sku":"D1Pro",
+"short":"D1 Pro 2K Dashcam. From Hikvision.",
+"intro":"Hikvision D1Pro D1 Pro 2K Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"C6PRO",
-"Type":"C6 Pro ADAS Dashcam with GPS"
+"Model":"D1Pro",
+"Type":"D1 Pro 2K Dashcam"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision C6S 4K ADAS Dashcam with GPS",
-"sku":"C6S",
-"short":"4K ADAS Dashcam with GPS. From Hikvision.",
-"intro":"Hikvision C6S 4K ADAS Dashcam with GPS. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision G2PRO G2 Pro 4K Front and Rear Dashcam",
+"sku":"G2PRO",
+"short":"G2 Pro 4K Front and Rear Dashcam. From Hikvision.",
+"intro":"Hikvision G2PRO G2 Pro 4K Front and Rear Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"C6S",
-"Type":"4K ADAS Dashcam with GPS"
+"Model":"G2PRO",
+"Type":"G2 Pro 4K Front and Rear Dashcam"
 },
 "discontinued":false
 },
@@ -451,28 +451,28 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision C8PRO 3.5K C8 Pro 3.5K Wide Angle ADAS Dashcam",
-"sku":"C8PRO 3.5K",
-"short":"C8 Pro 3.5K Wide Angle ADAS Dashcam. From Hikvision.",
-"intro":"Hikvision C8PRO 3.5K C8 Pro 3.5K Wide Angle ADAS Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision G2PRO-P (GPS) G2 Pro-P 4K Dashcam with In-Cabin Rear Camera",
+"sku":"G2PRO-P (GPS)",
+"short":"G2 Pro-P 4K Dashcam with In-Cabin Rear Camera. From Hikvision.",
+"intro":"Hikvision G2PRO-P (GPS) G2 Pro-P 4K Dashcam with In-Cabin Rear Camera. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"C8PRO 3.5K",
-"Type":"C8 Pro 3.5K Wide Angle ADAS Dashcam"
+"Model":"G2PRO-P (GPS)",
+"Type":"G2 Pro-P 4K Dashcam with In-Cabin Rear Camera"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision C8PRO 4K C8 Pro 4K ADAS Dashcam",
-"sku":"C8PRO 4K",
-"short":"C8 Pro 4K ADAS Dashcam. From Hikvision.",
-"intro":"Hikvision C8PRO 4K C8 Pro 4K ADAS Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision K2 Dashcam 1080P Wi-Fi",
+"sku":"K2",
+"short":"Dashcam 1080P Wi-Fi. From Hikvision.",
+"intro":"Hikvision K2 Dashcam 1080P Wi-Fi. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"C8PRO 4K",
-"Type":"C8 Pro 4K ADAS Dashcam"
+"Model":"K2",
+"Type":"Dashcam 1080P Wi-Fi"
 },
 "discontinued":false
 },
@@ -633,28 +633,28 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision D1 Dashcam 1080P Wi-Fi",
-"sku":"D1",
-"short":"Dashcam 1080P Wi-Fi. From Hikvision.",
-"intro":"Hikvision D1 Dashcam 1080P Wi-Fi. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision K5 2K Touch Screen Dashcam",
+"sku":"K5",
+"short":"2K Touch Screen Dashcam. From Hikvision.",
+"intro":"Hikvision K5 2K Touch Screen Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"D1",
-"Type":"Dashcam 1080P Wi-Fi"
+"Model":"K5",
+"Type":"2K Touch Screen Dashcam"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision D1Pro D1 Pro 2K Dashcam",
-"sku":"D1Pro",
-"short":"D1 Pro 2K Dashcam. From Hikvision.",
-"intro":"Hikvision D1Pro D1 Pro 2K Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision K5(2CH) Front and Rear Dashcam",
+"sku":"K5(2CH)",
+"short":"Front and Rear Dashcam. From Hikvision.",
+"intro":"Hikvision K5(2CH) Front and Rear Dashcam. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"D1Pro",
-"Type":"D1 Pro 2K Dashcam"
+"Model":"K5(2CH)",
+"Type":"Front and Rear Dashcam"
 },
 "discontinued":false
 },
@@ -14414,6 +14414,20 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
+"name":"Hikvision N6PRO N6 Pro Mirror Dashcam 9.35 inch",
+"sku":"N6PRO",
+"short":"N6 Pro Mirror Dashcam 9.35 inch. From Hikvision.",
+"intro":"Hikvision N6PRO N6 Pro Mirror Dashcam 9.35 inch. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"N6PRO",
+"Type":"N6 Pro Mirror Dashcam 9.35 inch"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
 "name":"Hikvision DS-MCW406/32G/GPS/WIFI Body Camera 2K",
 "sku":"DS-MCW406/32G/GPS/WIFI",
 "short":"Body Camera 2K. From Hikvision.",
@@ -14470,6 +14484,118 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
+"name":"Hikvision DS-MDT004/EX/GLE Handheld 4G Terminal",
+"sku":"DS-MDT004/EX/GLE",
+"short":"Handheld 4G Terminal. From Hikvision.",
+"intro":"Hikvision DS-MDT004/EX/GLE Handheld 4G Terminal. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"DS-MDT004/EX/GLE",
+"Type":"Handheld 4G Terminal"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision DS-MH2311/128G/GLE 4G Body Camera",
+"sku":"DS-MH2311/128G/GLE",
+"short":"4G Body Camera. From Hikvision.",
+"intro":"Hikvision DS-MH2311/128G/GLE 4G Body Camera. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"DS-MH2311/128G/GLE",
+"Type":"4G Body Camera"
+},
+"discontinued":true
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision DS-MH2311/32G/GLE 4G Body Camera",
+"sku":"DS-MH2311/32G/GLE",
+"short":"4G Body Camera. From Hikvision.",
+"intro":"Hikvision DS-MH2311/32G/GLE 4G Body Camera. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"DS-MH2311/32G/GLE",
+"Type":"4G Body Camera"
+},
+"discontinued":true
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision AE-DF3201-4GBOX(4G & GPS) Box for Dashcams",
+"sku":"AE-DF3201-4GBOX(4G & GPS)",
+"short":"Box for Dashcams. From Hikvision.",
+"intro":"Hikvision AE-DF3201-4GBOX(4G & GPS) Box for Dashcams. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"AE-DF3201-4GBOX(4G & GPS)",
+"Type":"Box for Dashcams"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision AE-DF3201-BOX (GPS only) For C8 Pro Dashcam",
+"sku":"AE-DF3201-BOX (GPS only)",
+"short":"For C8 Pro Dashcam. From Hikvision.",
+"intro":"Hikvision AE-DF3201-BOX (GPS only) For C8 Pro Dashcam. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"AE-DF3201-BOX (GPS only)",
+"Type":"For C8 Pro Dashcam"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5 Dashcam accessory",
+"sku":"AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5",
+"short":"Dashcam accessory. From Hikvision.",
+"intro":"Hikvision AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5 Dashcam accessory. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"AE-DF7351 - Buckline MINI-D1/D1pro/K2/K5",
+"Type":"Dashcam accessory"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
+"sku":"AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
+"short":"Dashcam Hardwire Kit Micro-USB. From Hikvision.",
+"intro":"Hikvision AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"AE-DF7351 - Buckline Micro-USB (3.5m) B1/F6/C6 Series",
+"Type":"Dashcam Hardwire Kit Micro-USB"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
+"name":"Hikvision AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
+"sku":"AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
+"short":"Dashcam Hardwire Kit Type-C. From Hikvision.",
+"intro":"Hikvision AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series. It is used in vehicles or worn by staff on duty.",
+"specs":{
+"Brand":"Hikvision",
+"Model":"AE-DF7351 - Buckline TYPE-C (3.5m) C8 Series",
+"Type":"Dashcam Hardwire Kit Type-C"
+},
+"discontinued":false
+},
+{
+"category":"dashcams-body-cameras",
+"brand":"Hikvision",
 "name":"Hikvision DS-MDS001/2T Body Camera Dock Station",
 "sku":"DS-MDS001/2T",
 "short":"Body Camera Dock Station. From Hikvision.",
@@ -14512,20 +14638,6 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision DS-MDT004/EX/GLE Handheld 4G Terminal",
-"sku":"DS-MDT004/EX/GLE",
-"short":"Handheld 4G Terminal. From Hikvision.",
-"intro":"Hikvision DS-MDT004/EX/GLE Handheld 4G Terminal. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MDT004/EX/GLE",
-"Type":"Handheld 4G Terminal"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
 "name":"Hikvision DS-MH1310-N1 Body Camera Battery 3300 mAh",
 "sku":"DS-MH1310-N1",
 "short":"Body Camera Battery 3300 mAh. From Hikvision.",
@@ -14550,118 +14662,6 @@
 "Type":"Portable PTZ Battery Charger"
 },
 "discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1710-N1-MG Body Camera Clip",
-"sku":"DS-MH1710-N1-MG",
-"short":"Body Camera Clip. From Hikvision.",
-"intro":"Hikvision DS-MH1710-N1-MG Body Camera Clip. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1710-N1-MG",
-"Type":"Body Camera Clip"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1710-N1-S Body Camera Metal Clip",
-"sku":"DS-MH1710-N1-S",
-"short":"Body Camera Metal Clip. From Hikvision.",
-"intro":"Hikvision DS-MH1710-N1-S Body Camera Metal Clip. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1710-N1-S",
-"Type":"Body Camera Metal Clip"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1711-HM Body Camera Chest Harness",
-"sku":"DS-MH1711-HM",
-"short":"Body Camera Chest Harness. From Hikvision.",
-"intro":"Hikvision DS-MH1711-HM Body Camera Chest Harness. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1711-HM",
-"Type":"Body Camera Chest Harness"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1716 Body Camera Alligator Clip",
-"sku":"DS-MH1716",
-"short":"Body Camera Alligator Clip. From Hikvision.",
-"intro":"Hikvision DS-MH1716 Body Camera Alligator Clip. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1716",
-"Type":"Body Camera Alligator Clip"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1721 Body Camera Shoulder Harness",
-"sku":"DS-MH1721",
-"short":"Body Camera Shoulder Harness. From Hikvision.",
-"intro":"Hikvision DS-MH1721 Body Camera Shoulder Harness. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1721",
-"Type":"Body Camera Shoulder Harness"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH1790 Anti-knock Pad, Portable PTZ",
-"sku":"DS-MH1790",
-"short":"Anti-knock Pad, Portable PTZ. From Hikvision.",
-"intro":"Hikvision DS-MH1790 Anti-knock Pad, Portable PTZ. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH1790",
-"Type":"Anti-knock Pad, Portable PTZ"
-},
-"discontinued":false
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH2311/128G/GLE 4G Body Camera",
-"sku":"DS-MH2311/128G/GLE",
-"short":"4G Body Camera. From Hikvision.",
-"intro":"Hikvision DS-MH2311/128G/GLE 4G Body Camera. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH2311/128G/GLE",
-"Type":"4G Body Camera"
-},
-"discontinued":true
-},
-{
-"category":"dashcams-body-cameras",
-"brand":"Hikvision",
-"name":"Hikvision DS-MH2311/32G/GLE 4G Body Camera",
-"sku":"DS-MH2311/32G/GLE",
-"short":"4G Body Camera. From Hikvision.",
-"intro":"Hikvision DS-MH2311/32G/GLE 4G Body Camera. It is used in vehicles or worn by staff on duty.",
-"specs":{
-"Brand":"Hikvision",
-"Model":"DS-MH2311/32G/GLE",
-"Type":"4G Body Camera"
-},
-"discontinued":true
 },
 {
 "category":"ip-cameras",
@@ -15978,28 +15978,28 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision G2PRO G2 Pro 4K Front and Rear Dashcam",
-"sku":"G2PRO",
-"short":"G2 Pro 4K Front and Rear Dashcam. From Hikvision.",
-"intro":"Hikvision G2PRO G2 Pro 4K Front and Rear Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1710-N1-MG Body Camera Clip",
+"sku":"DS-MH1710-N1-MG",
+"short":"Body Camera Clip. From Hikvision.",
+"intro":"Hikvision DS-MH1710-N1-MG Body Camera Clip. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"G2PRO",
-"Type":"G2 Pro 4K Front and Rear Dashcam"
+"Model":"DS-MH1710-N1-MG",
+"Type":"Body Camera Clip"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision G2PRO-P (GPS) G2 Pro-P 4K Dashcam with In-Cabin Rear Camera",
-"sku":"G2PRO-P (GPS)",
-"short":"G2 Pro-P 4K Dashcam with In-Cabin Rear Camera. From Hikvision.",
-"intro":"Hikvision G2PRO-P (GPS) G2 Pro-P 4K Dashcam with In-Cabin Rear Camera. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1710-N1-S Body Camera Metal Clip",
+"sku":"DS-MH1710-N1-S",
+"short":"Body Camera Metal Clip. From Hikvision.",
+"intro":"Hikvision DS-MH1710-N1-S Body Camera Metal Clip. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"G2PRO-P (GPS)",
-"Type":"G2 Pro-P 4K Dashcam with In-Cabin Rear Camera"
+"Model":"DS-MH1710-N1-S",
+"Type":"Body Camera Metal Clip"
 },
 "discontinued":false
 },
@@ -17009,42 +17009,42 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision K2 Dashcam 1080P Wi-Fi",
-"sku":"K2",
-"short":"Dashcam 1080P Wi-Fi. From Hikvision.",
-"intro":"Hikvision K2 Dashcam 1080P Wi-Fi. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1711-HM Body Camera Chest Harness",
+"sku":"DS-MH1711-HM",
+"short":"Body Camera Chest Harness. From Hikvision.",
+"intro":"Hikvision DS-MH1711-HM Body Camera Chest Harness. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"K2",
-"Type":"Dashcam 1080P Wi-Fi"
+"Model":"DS-MH1711-HM",
+"Type":"Body Camera Chest Harness"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision K5 2K Touch Screen Dashcam",
-"sku":"K5",
-"short":"2K Touch Screen Dashcam. From Hikvision.",
-"intro":"Hikvision K5 2K Touch Screen Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1716 Body Camera Alligator Clip",
+"sku":"DS-MH1716",
+"short":"Body Camera Alligator Clip. From Hikvision.",
+"intro":"Hikvision DS-MH1716 Body Camera Alligator Clip. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"K5",
-"Type":"2K Touch Screen Dashcam"
+"Model":"DS-MH1716",
+"Type":"Body Camera Alligator Clip"
 },
 "discontinued":false
 },
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision K5(2CH) Front and Rear Dashcam",
-"sku":"K5(2CH)",
-"short":"Front and Rear Dashcam. From Hikvision.",
-"intro":"Hikvision K5(2CH) Front and Rear Dashcam. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1721 Body Camera Shoulder Harness",
+"sku":"DS-MH1721",
+"short":"Body Camera Shoulder Harness. From Hikvision.",
+"intro":"Hikvision DS-MH1721 Body Camera Shoulder Harness. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"K5(2CH)",
-"Type":"Front and Rear Dashcam"
+"Model":"DS-MH1721",
+"Type":"Body Camera Shoulder Harness"
 },
 "discontinued":false
 },
@@ -18771,14 +18771,14 @@
 {
 "category":"dashcams-body-cameras",
 "brand":"Hikvision",
-"name":"Hikvision N6PRO N6 Pro Mirror Dashcam 9.35 inch",
-"sku":"N6PRO",
-"short":"N6 Pro Mirror Dashcam 9.35 inch. From Hikvision.",
-"intro":"Hikvision N6PRO N6 Pro Mirror Dashcam 9.35 inch. It is used in vehicles or worn by staff on duty.",
+"name":"Hikvision DS-MH1790 Anti-knock Pad, Portable PTZ",
+"sku":"DS-MH1790",
+"short":"Anti-knock Pad, Portable PTZ. From Hikvision.",
+"intro":"Hikvision DS-MH1790 Anti-knock Pad, Portable PTZ. It is used in vehicles or worn by staff on duty.",
 "specs":{
 "Brand":"Hikvision",
-"Model":"N6PRO",
-"Type":"N6 Pro Mirror Dashcam 9.35 inch"
+"Model":"DS-MH1790",
+"Type":"Anti-knock Pad, Portable PTZ"
 },
 "discontinued":false
 },
