@@ -3,11 +3,12 @@
 namespace App\Filament\Widgets;
 
 use App\Models\Order;
+use App\Models\Setting;
 use Filament\Widgets\ChartWidget;
 
 class SalesChart extends ChartWidget
 {
-    protected static ?int $sort = 2;
+    protected static ?int $sort = 3;
 
     protected int|string|array $columnSpan = 'full';
 
@@ -21,6 +22,12 @@ class SalesChart extends ChartWidget
         'plugins' => ['legend' => ['display' => false]],
         'scales' => ['y' => ['beginAtZero' => true], 'x' => ['grid' => ['display' => false]]],
     ];
+
+    /** Orders only come in while prices are shown. */
+    public static function canView(): bool
+    {
+        return Setting::showsPrices();
+    }
 
     protected function getType(): string
     {

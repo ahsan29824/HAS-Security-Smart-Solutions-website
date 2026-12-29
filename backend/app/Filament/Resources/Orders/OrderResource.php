@@ -5,6 +5,7 @@ namespace App\Filament\Resources\Orders;
 use App\Enums\OrderStatus;
 use App\Enums\PaymentMethod;
 use App\Models\Order;
+use App\Support\Phone;
 use Filament\Actions\Action;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\Select;
@@ -44,9 +45,7 @@ class OrderResource extends Resource
 
     public static function whatsappUrl(Order $order): string
     {
-        $phone = preg_replace('/^0/', '92', $order->phone);
-
-        return "https://wa.me/{$phone}?text=".rawurlencode("Assalam o Alaikum {$order->customer_name}, this is HAS Security about your order {$order->number}.");
+        return Phone::whatsappUrl($order->phone, "Assalam o Alaikum {$order->customer_name}, this is HAS Security about your order {$order->number}.");
     }
 
     public static function invoiceAction(): Action

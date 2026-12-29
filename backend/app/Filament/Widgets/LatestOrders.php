@@ -4,15 +4,22 @@ namespace App\Filament\Widgets;
 
 use App\Filament\Resources\Orders\OrderResource;
 use App\Models\Order;
+use App\Models\Setting;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 use Filament\Widgets\TableWidget;
 
 class LatestOrders extends TableWidget
 {
-    protected static ?int $sort = 3;
+    protected static ?int $sort = 4;
 
     protected int|string|array $columnSpan = 'full';
+
+    /** Orders only come in while prices are shown. */
+    public static function canView(): bool
+    {
+        return Setting::showsPrices();
+    }
 
     public function table(Table $table): Table
     {

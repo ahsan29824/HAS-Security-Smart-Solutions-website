@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Products;
 
 use App\Enums\StockStatus;
+use App\Models\Category;
 use App\Models\Product;
 use App\Support\Storefront;
 use Filament\Actions\Action;
@@ -112,6 +113,7 @@ class ProductResource extends Resource
                 SelectFilter::make('brand')->relationship('brand', 'name')->preload(),
                 SelectFilter::make('stock_status')->label('Stock')->options(StockStatus::class),
                 TernaryFilter::make('is_active')->label('Shown in shop'),
+                TernaryFilter::make('price')->label('Price filled in')->nullable(),
             ])
             ->recordActions([
                 Action::make('view')->label('View')->icon('heroicon-o-eye')->iconButton()->color('gray')
@@ -126,6 +128,12 @@ class ProductResource extends Resource
                         ->action(fn (Collection $records) => $records->each->update(['is_active' => false]))->deselectRecordsAfterCompletion(),
                     BulkAction::make('show')->label('Show in shop')->icon('heroicon-o-eye')
                         ->action(fn (Collection $records) => $records->each->update(['is_active' => true]))->deselectRecordsAfterCompletion(),
+                    BulkAction::make('stock')->label('Change stock')->icon('heroicon-o-archive-box')
+                        ->schema([Select::make('stock_status')->label('Stock')->options(StockStatus::class)->required()])
+                        ->action(fn (Collection $records, array $data) => $records->each->update($data))->deselectRecordsAfterCompletion(),
+                    BulkAction::make('category')->label('Move to category')->icon('heroicon-o-folder-arrow-down')
+                        ->schema([Select::make('category_id')->label('Category')->options(fn () => Category::orderBy('sort_order')->pluck('name', 'id'))->required()->searchable()])
+                        ->action(fn (Collection $records, array $data) => $records->each->update($data))->deselectRecordsAfterCompletion(),
                     DeleteBulkAction::make(),
                 ]),
             ]);

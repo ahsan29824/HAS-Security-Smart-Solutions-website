@@ -2,7 +2,9 @@
 
 namespace Tests\Feature;
 
+use App\Enums\InquiryStatus;
 use App\Enums\OrderStatus;
+use App\Enums\StockStatus;
 use App\Filament\Pages\ShopSettings;
 use App\Filament\Resources\Brands\Pages\ManageBrands;
 use App\Filament\Resources\Categories\Pages\ManageCategories;
@@ -13,6 +15,7 @@ use App\Filament\Resources\Orders\Pages\ListOrders;
 use App\Filament\Resources\Products\Pages\CreateProduct;
 use App\Filament\Resources\Products\Pages\EditProduct;
 use App\Filament\Resources\Products\Pages\ListProducts;
+use App\Filament\Widgets\LatestInquiries;
 use App\Filament\Widgets\LatestOrders;
 use App\Filament\Widgets\SalesChart;
 use App\Filament\Widgets\ShopStats;
@@ -363,7 +366,7 @@ class ShopTest extends TestCase
         Livewire::test(ManageBrands::class)->assertSee('Hikvision');
         Livewire::test(ShopSettings::class)->fillForm(['bank_details' => 'Meezan'])->call('save')->assertNotified();
         $this->assertSame('Meezan', Setting::get('bank_details'));
-        Livewire::test(ShopStats::class)->assertSee('Orders to confirm')->assertSee('New enquiries');
+        Livewire::test(ShopStats::class)->assertSee('Orders to confirm')->assertSee('New inquiries');
     }
 
     public function test_malformed_input_gets_a_clear_answer_instead_of_a_server_error(): void
@@ -486,8 +489,8 @@ class ShopTest extends TestCase
         $this->assertNull($product->refresh()->brand_id);
 
         $inquiry = Inquiry::create(['name' => 'Ali', 'phone' => '03001234567', 'message' => 'Hi']);
-        Livewire::test(ListInquiries::class)->call('updateTableColumnState', 'is_handled', (string) $inquiry->id, true);
-        $this->assertTrue($inquiry->refresh()->is_handled);
+        Livewire::test(ListInquiries::class)->call('updateTableColumnState', 'status', (string) $inquiry->id, 'quoted');
+        $this->assertSame(InquiryStatus::Quoted, $inquiry->refresh()->status);
         Livewire::test(ListInquiries::class)->callAction(TestAction::make('delete')->table($inquiry));
         $this->assertModelMissing($inquiry);
     }
@@ -643,5 +646,77 @@ class ShopTest extends TestCase
 
         $this->travel(25)->hours();
         $this->get($link)->assertNotFound();
+    }
+
+    public function test_admin_adds_and_follows_up_an_inquiry(): void
+    {
+        $this->actingAs($this->admin());
+        $caller = ['name' => 'Bilal', 'phone' => '+92 300 1234567', 'message' => 'Four cameras', 'status' => 'new'];
+
+        Livewire::test(ListInquiries::class)->callAction('create', [...$caller, 'phone' => '12'])->assertHasFormErrors(['phone']);
+        Livewire::test(ListInquiries::class)->callAction('create', $caller)->assertHasNoFormErrors();
+        $inquiry = Inquiry::sole();
+        $this->assertSame('03001234567', $inquiry->phone);
+
+        Livewire::test(ListInquiries::class)
+            ->assertActionHasUrl(TestAction::make('whatsapp')->table($inquiry), 'https://wa.me/923001234567?text='.rawurlencode('Assalam o Alaikum Bilal, this is HAS Security about your inquiry.'))
+            ->callAction(TestAction::make('edit')->table($inquiry), ['status' => 'quoted', 'follow_up_on' => today()->toDateString(), 'admin_note' => 'Gave Rs. 60,000'])
+            ->assertHasNoFormErrors();
+        $this->assertSame('Gave Rs. 60,000', $inquiry->refresh()->admin_note);
+        $this->assertTrue($inquiry->isDue());
+    }
+
+    public function test_dashboard_lists_new_and_due_inquiries_only(): void
+    {
+        $add = fn (string $status, ?string $day) => Inquiry::create(['name' => 'Ali', 'phone' => '03001234567', 'message' => 'Hi', 'status' => $status, 'follow_up_on' => $day]);
+        $shown = [$add('new', null), $add('contacted', today()->subDay()->toDateString()), $add('quoted', today()->toDateString())];
+        $hidden = [$add('contacted', null), $add('quoted', today()->addDay()->toDateString()), $add('won', today()->toDateString()), $add('lost', today()->subDay()->toDateString())];
+        $this->actingAs($this->admin());
+
+        Livewire::test(LatestInquiries::class)->assertCanSeeTableRecords($shown)->assertCanNotSeeTableRecords($hidden);
+        Livewire::test(ListInquiries::class)->filterTable('due')->assertCountTableRecords(2);
+        $this->assertSame(2, Inquiry::due()->count());
+    }
+
+    public function test_dashboard_shows_orders_only_while_prices_are_shown(): void
+    {
+        $this->assertTrue(SalesChart::canView() && LatestOrders::canView());
+        Setting::put('show_prices', '0');
+        $this->assertFalse(SalesChart::canView() || LatestOrders::canView());
+        $this->actingAs($this->admin());
+        Livewire::test(ShopStats::class)->assertSee('Call back due')->assertSee('Inquiries this month')->assertDontSee('Orders to confirm');
+        $this->get('/admin')->assertOk();
+    }
+
+    public function test_excel_files_hold_the_filtered_list_and_no_formulas(): void
+    {
+        $this->actingAs($this->admin());
+        Inquiry::create(['name' => '=HYPERLINK("http://bad.test")', 'phone' => '03001234567', 'message' => 'سلام']);
+        Inquiry::create(['name' => 'Closed', 'phone' => '03007654321', 'message' => 'Hi', 'status' => 'lost']);
+        $file = fn ($test) => base64_decode($test->effects['download']['content']);
+
+        $inquiries = $file(Livewire::test(ListInquiries::class)->filterTable('status', ['new'])->callAction('export')->assertFileDownloaded());
+        $this->assertStringContainsString("'=HYPERLINK", $inquiries);
+        $this->assertStringContainsString('0300-1234567', $inquiries);
+        $this->assertStringContainsString('سلام', $inquiries);
+        $this->assertStringNotContainsString('Closed', $inquiries);
+
+        $products = $file(Livewire::test(ListProducts::class)->callAction('export')->assertFileDownloaded());
+        $this->assertSame(Product::count() + 1, substr_count($products, "\n"));
+    }
+
+    public function test_admin_changes_stock_and_category_of_many_products(): void
+    {
+        $this->actingAs($this->admin());
+        $products = Product::limit(2)->get();
+        $category = Category::whereNotIn('id', $products->pluck('category_id'))->firstOrFail();
+
+        Livewire::test(ListProducts::class)->selectTableRecords($products->modelKeys())->callAction(TestAction::make('stock')->table()->bulk(), ['stock_status' => 'on_order']);
+        Livewire::test(ListProducts::class)->selectTableRecords($products->modelKeys())->callAction(TestAction::make('category')->table()->bulk(), ['category_id' => $category->id]);
+
+        $products->each(function (Product $product) use ($category) {
+            $this->assertSame(StockStatus::OnOrder, $product->refresh()->stock_status);
+            $this->assertSame($category->id, $product->category_id);
+        });
     }
 }
