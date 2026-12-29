@@ -98,7 +98,11 @@ export async function Header() {
           )}
           <WishlistLink />
           <div className="hidden lg:block"><AccountLink /></div>
-          <MobileMenu categories={categories} links={[navLinks[0], ...brandLinks, ...quoteItems.map(({ href, label }) => ({ href, label })), ...navLinks.slice(1), ...helpLinks, { href: "/account", label: "My account" }, { href: "/wishlist", label: "My wishlist" }]} />
+          <MobileMenu
+            categories={categories}
+            brands={[...brandLinks, ...quoteItems.map(({ href, label }) => ({ href, label })), { href: "/brands", label: "All brands" }]}
+            help={[...helpLinks, navLinks[2]]}
+          />
         </div>
       </div>
       <nav aria-label="Main" className="relative hidden border-t border-line lg:block">
