@@ -18,18 +18,16 @@ const grey = "bg-[#66696a] text-white hover:bg-coal-900";
 
 const big = "block text-[1.75rem] leading-[1.2] sm:text-4xl md:text-2xl lg:text-3xl xl:text-5xl 2xl:text-[3.25rem]";
 const mid = "block text-[1.375rem] leading-snug sm:text-3xl md:text-xl lg:text-2xl xl:text-[2.125rem]";
-/** For product lines that are not in the online shop: opens the contact form with the product filled in. */
-const ask = (product: string) => `/contact?interest=${encodeURIComponent(product)}`;
 
 /** `art` names two pictures in public/deck: a wide one, and a tall one for phones with room for the text on top. */
 const banners: Banner[] = [
   {
-    art: "colorvu", link: "Explore the range", href: "/shop?brand=hikvision", button: pale,
+    art: "colorvu", link: "Explore the range", href: "/shop?brand=hikvision&search=colorvu", button: pale,
     title: <><span className={`${big} underline-sketch mb-2 w-fit`}>Hikvision</span><span className={`${big} underline-sketch w-fit`}>ColorVu Series</span></>,
     text: <span className="font-semibold text-coal-950 xl:text-[1.625rem]">Full colour, even at night</span>,
   },
   {
-    art: "discuss", logo: true, link: "Get a price", href: ask("Bosch CCS 1000 D discussion system"), button: pale,
+    art: "discuss", logo: true, link: "Shop Now", href: "/category/conference-systems?search=CCS", button: pale,
     title: <><span className={big}>Discussion Systems</span><span className={mid}>Bosch CCS 1000 D</span></>,
     text: "Table microphones and one control unit, for meeting rooms and halls.",
   },
@@ -39,39 +37,39 @@ const banners: Banner[] = [
     text: <span className="font-display text-xl xl:text-2xl">Fewer false alarms from Hikvision cameras</span>,
   },
   {
-    art: "tandem", dark: true, link: "Get a price", href: ask("Hikvision TandemVu PTZ camera"), button: white,
+    art: "tandem", dark: true, link: "Shop Now", href: "/category/ptz-cameras", button: white,
     title: <span className={`${big} font-semibold`}>PTZ Cameras</span>,
-    text: <span className="xl:text-2xl xl:leading-snug">Turn, tilt and zoom over a wide area. Ask us for Hikvision TandemVu.</span>,
+    text: <span className="xl:text-2xl xl:leading-snug">Turn, tilt and zoom over a wide area, with Hikvision TandemVu.</span>,
   },
   {
-    art: "ezviz", logo: true, dark: true, link: "Get a price", href: ask("EZVIZ Wi-Fi smart home cameras"), button: blue,
+    art: "ezviz", logo: true, dark: true, link: "Shop Now", href: "/category/smart-home-cameras", button: blue,
     title: <span className={`${big} font-semibold`}>Smart Home<br />Cameras</span>,
-    text: "Wi-Fi cameras for every room, on your mobile. Ask us for EZVIZ.",
+    text: "Wi-Fi cameras for every room, on your mobile, from EZVIZ.",
   },
   {
-    art: "battery", logo: true, dark: true, link: "Get a price", href: ask("EZVIZ battery camera"), button: white,
+    art: "battery", logo: true, dark: true, link: "Shop Now", href: "/category/smart-home-cameras?search=battery", button: white,
     title: <><span className="mb-3 block w-fit rounded-full bg-white/20 px-4 py-1.5 font-sans text-base font-normal xl:text-lg">Wi-Fi Battery Cameras</span><span className={`${big} font-semibold`}>No wires to run.</span></>,
-    text: "Runs on battery, with solar as an option. Ask us for EZVIZ.",
+    text: "Runs on battery, with solar as an option, from EZVIZ.",
   },
   {
-    art: "confer", logo: true, link: "Get a price", href: ask("Bosch DICENTIS conference system"), button: grey,
+    art: "confer", logo: true, link: "Shop Now", href: "/category/conference-systems", button: grey,
     title: <><span className={big}>Conference Systems</span><span className="mt-2 block text-lg xl:text-2xl">Bosch DICENTIS</span></>,
     text: "Clear sound for boardrooms, councils and large halls.",
   },
   {
-    art: "faceid", dark: true, link: "Shop Now", href: "/category/access-control-smart-locks", button: "rounded-full bg-white text-coal-900 hover:bg-silver",
+    art: "faceid", dark: true, link: "Shop Now", href: "/category/access-control-smart-locks?search=face", button: "rounded-full bg-white text-coal-900 hover:bg-silver",
     title: <><span className="mb-1 block font-sans text-lg font-normal xl:text-[1.625rem]">Look, and the door opens</span><span className={big}>Face Recognition Terminals</span></>,
     text: "Face, fingerprint and card terminals for doors and staff attendance.",
   },
   {
-    art: "speakers", logo: true, link: "Get a price", href: ask("Public address loudspeakers"), button: pale,
+    art: "speakers", logo: true, link: "Shop Now", href: "/category/public-address?search=speaker", button: pale,
     title: <span className={big}>Public Address Loudspeakers</span>,
     text: "Horn, column and ceiling speakers for mosques, schools, offices and factories.",
   },
   {
-    art: "dash", logo: true, link: "Get a price", href: ask("Hikvision dashcam"), button: grey,
+    art: "dash", logo: true, link: "Shop Now", href: "/category/dashcams-body-cameras", button: grey,
     title: <span className={`${big} font-semibold`}>Every trip,<br />on record.</span>,
-    text: "Dashcams for cars, vans and trucks. Ask us for Hikvision.",
+    text: "Dashcams for cars, vans and trucks, from Hikvision.",
   },
 ];
 

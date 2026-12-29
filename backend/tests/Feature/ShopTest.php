@@ -27,6 +27,7 @@ use App\Models\Product;
 use App\Models\Setting;
 use App\Models\User;
 use App\Notifications\ResetCustomerPassword;
+use App\Support\PatientMySqlConnector;
 use Database\Seeders\DatabaseSeeder;
 use Filament\Actions\Testing\TestAction;
 use Filament\Auth\Pages\Login;
@@ -39,8 +40,11 @@ use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Once;
+use Illuminate\Support\Sleep;
 use Illuminate\Support\Str;
 use Livewire\Livewire;
+use PDO;
+use PDOException;
 use Tests\TestCase;
 
 class ShopTest extends TestCase
@@ -122,6 +126,39 @@ class ShopTest extends TestCase
         $slug = Product::where('stock_status', 'on_order')->value('slug');
         $this->getJson("/api/v1/products/{$slug}")->assertOk()->assertJsonPath('data.purchasable', false);
         $this->assertLessThanOrEqual($lastId, collect($this->getJson('/api/v1/products')->json('data'))->max('id'));
+    }
+
+    public function test_a_refused_database_connection_is_tried_again_after_a_wait(): void
+    {
+        Sleep::fake();
+        $connector = new class extends PatientMySqlConnector
+        {
+            public ?PDO $pdo = null;
+
+            public int $tries = 0;
+
+            public int $refusals = 2;
+
+            public string $error = 'SQLSTATE[HY000] [2002] Operation not permitted';
+
+            protected function open($dsn, $username, #[\SensitiveParameter] $password, $options)
+            {
+                return ++$this->tries > $this->refusals ? $this->pdo : throw new PDOException($this->error);
+            }
+        };
+
+        $connector->pdo = $this->createStub(PDO::class);
+
+        $this->assertInstanceOf(PatientMySqlConnector::class, app('db.connector.mysql'));
+        $this->assertInstanceOf(PDO::class, $connector->createConnection('', [], []));
+        $this->assertSame(3, $connector->tries);
+        Sleep::assertSleptTimes(2);
+
+        // A wrong password is reported at once.
+        [$connector->tries, $connector->error] = [0, 'SQLSTATE[HY000] [1045] Access denied'];
+        $this->assertThrows(fn () => $connector->createConnection('', [], []), PDOException::class);
+        $this->assertSame(1, $connector->tries);
+        Sleep::assertSleptTimes(2);
     }
 
     public function test_photos_are_added_only_to_products_without_one(): void
