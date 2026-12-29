@@ -5,6 +5,10 @@
 
 When the supplier's own photo of a real model is available, replace the picture in `public/deck`.
 
+# About page
+
+- `public/banners/installer.webp`: generated with Canva's AI image tool on 29 December 2026. Replace it with a photo of a real HAS installation when there is one.
+
 # Product photos
 
 Photos of the products added with `shop:add-range` were taken from esco.pk on 29 December 2026. The shop owner states that ESCO gave permission. Keep that permission in writing.

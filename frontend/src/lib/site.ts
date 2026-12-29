@@ -1,5 +1,6 @@
 export const site = {
   name: "HAS Security Smart Solutions",
+  owner: "Hasan Ansari",
   tagline: "Smart Security For A Safer Tomorrow",
   taglineUrdu: "Karachi Ka Apna Security Expert",
   description:
