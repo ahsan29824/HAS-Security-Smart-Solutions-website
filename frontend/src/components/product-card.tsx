@@ -34,13 +34,13 @@ export function ProductCard({ product: p, priority = false, list = false }: { pr
         <p className="truncate text-xs font-semibold tracking-widest text-steel uppercase">{p.brand?.name ?? p.category.name.split(" & ")[0]}</p>
         <h3 className="mt-1 text-copy leading-snug font-semibold sm:text-base"><Link href={href} className="hover:underline">{p.name}</Link></h3>
         {p.short_description && <p className={`mt-1.5 text-copy leading-normal text-steel ${list ? "line-clamp-2 max-w-[70ch]" : "line-clamp-3 max-sm:hidden"}`}>{p.short_description}</p>}
-        <div className={`mt-auto pt-3 sm:pt-4 ${list ? "sm:max-w-76" : ""}`}>
+        <div className={`@container mt-auto pt-3 sm:pt-4 ${list ? "sm:max-w-76" : ""}`}>
           {p.price !== null && <Price price={p.price} className="mb-2.5 text-xl sm:text-2xl" />}
-          {/* On phones the button has no icon, and on the smallest ones WhatsApp is inside "Inquire now". */}
-          <div className="flex gap-1.5 sm:gap-2 max-sm:min-h-11 [&>button:first-child]:flex-1 max-sm:[&>button:first-child]:px-1 max-sm:[&>button:first-child>svg]:hidden">
+          {/* The card's own width decides what fits: first the icon goes, then WhatsApp, which is also inside "Inquire now". */}
+          <div className={`flex gap-1.5 sm:gap-2 max-sm:min-h-11 [&>button:first-child]:flex-1 ${list ? "@max-[16.5rem]:[&>button:first-child]:px-1 @max-[16.5rem]:[&>button:first-child>svg]:hidden" : "@max-[13rem]:[&>button:first-child]:px-1 @max-[13rem]:[&>button:first-child>svg]:hidden"}`}>
             <AddToCart product={p} />
-            <a href={productWhatsapp(p)} target="_blank" rel="noopener" aria-label={`Ask about ${p.name} on WhatsApp`} title="Ask on WhatsApp" className="grid w-11 shrink-0 place-items-center rounded-xl bg-[#e3f4e9] text-[#0f8545] transition-colors duration-200 hover:bg-[#0f8545] hover:text-white max-[23.5rem]:hidden sm:rounded-lg"><WhatsAppIcon /></a>
-            {list && <WishlistButton product={p} className="grid w-11 shrink-0 place-items-center rounded-xl border border-line transition-colors duration-200 hover:border-coal-900 sm:rounded-lg" />}
+            <a href={productWhatsapp(p)} target="_blank" rel="noopener" aria-label={`Ask about ${p.name} on WhatsApp`} title="Ask on WhatsApp" className={`grid w-11 shrink-0 place-items-center rounded-xl bg-[#e3f4e9] text-[#0f8545] transition-colors duration-200 hover:bg-[#0f8545] hover:text-white sm:rounded-lg ${list ? "@max-[12.75rem]:hidden" : "@max-[8.75rem]:hidden"}`}><WhatsAppIcon /></a>
+            {list && <WishlistButton product={p} className="grid w-11 shrink-0 place-items-center rounded-xl border border-line transition-colors duration-200 hover:border-coal-900 @max-[9.4rem]:hidden sm:rounded-lg" />}
           </div>
         </div>
       </div>

@@ -20,7 +20,7 @@ export default function GuidesPage() {
           <li key={g.slug}>
             <Link href={`/guides/${g.slug}`} className="group panel flex h-full items-center gap-5 overflow-hidden p-5 transition-shadow duration-300 hover:shadow-lg hover:shadow-coal-950/10 sm:gap-8 sm:p-8">
               <span className="grid size-24 shrink-0 place-items-center rounded-full bg-[#e8eaea] p-4 lg:size-36 lg:p-6"><Image src={categoryPhoto(g.icon)} alt="" width={200} height={200} className="size-full min-h-0 object-contain transition-transform duration-500 ease-soft group-hover:scale-108" /></span>
-              <span>
+              <span className="min-w-0">
                 <span className="block font-display text-xl leading-tight font-medium lg:text-2xl">{g.title}</span>
                 <span className="mt-2 block text-steel">{g.card}</span>
                 <span className="mt-3 block font-medium underline underline-offset-4">Read guide</span>

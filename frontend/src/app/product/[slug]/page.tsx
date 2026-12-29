@@ -78,7 +78,7 @@ export default async function ProductPage({ params }: Props) {
       <div className="panel mt-4 grid gap-6 p-4 sm:p-6 md:grid-cols-2 lg:mt-5 lg:grid-rows-[auto_1fr] lg:gap-x-10 lg:p-8 xl:gap-x-12">
         <div className="lg:row-span-2"><Gallery images={p.images} name={p.name} icon={p.category.icon} /></div>
         <div className="min-w-0">
-          <div className="flex min-h-8 items-center justify-between gap-4">
+          <div className="flex min-h-8 flex-wrap items-center justify-between gap-x-4">
             {p.brand ? <Link href={`/shop?brand=${p.brand.slug}`} className="py-1 text-sm font-semibold tracking-widest text-steel uppercase hover:text-ink hover:underline">{p.brand.name}</Link> : <Link href={`/category/${p.category.slug}`} className="min-w-0 truncate py-1 text-steel hover:text-ink hover:underline">{p.category.name}</Link>}
             <p className={`flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1 text-copy font-medium ${stock.look}`}>
               <Icon name={stock.icon} className="size-4" />{stock.label}
