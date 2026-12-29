@@ -14,9 +14,9 @@ export function AccountLink() {
   return (
     <Link href={loggedIn ? "/account" : "/login"} aria-label={loggedIn ? "My account" : "Log in or register"} className="group flex items-center gap-3">
       <span className="round-icon"><Icon name="user" /></span>
-      <span className="hidden text-sm leading-snug lg:block">
-        <span className="block text-steel">{loggedIn ? "Welcome" : "Guest"}</span>
-        <span className="block font-semibold">{loggedIn ? "My account" : "Log in"}</span>
+      <span className="hidden leading-snug xl:block">
+        <span className="block">{loggedIn ? "Welcome" : "Guest"}</span>
+        <span className="block text-sm text-steel">{loggedIn ? "My Account" : "Log in"}</span>
       </span>
     </Link>
   );

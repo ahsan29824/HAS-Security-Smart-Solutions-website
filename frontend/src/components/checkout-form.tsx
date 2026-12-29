@@ -57,7 +57,7 @@ export function CheckoutForm({ customer }: { customer: Customer | null }) {
 
   if (placed) return <p role="status" className="shell py-12 text-lg">Opening your order</p>;
   if (items.length === 0) {
-    return <div className="shell py-12"><p className="text-lg">Your cart is empty, so there is nothing to check out.</p><Link href="/shop" className="btn-navy mt-5">Shop products</Link></div>;
+    return <div className="shell py-12"><p className="text-lg">Your cart is empty, so there is nothing to check out.</p><Link href="/shop" className="btn-dark mt-5">Shop products</Link></div>;
   }
 
   return (
@@ -77,8 +77,8 @@ export function CheckoutForm({ customer }: { customer: Customer | null }) {
           <legend className="mb-4 font-display text-2xl font-semibold">How would you like to pay?</legend>
           <div className="space-y-3">
             {methods.map((m) => (
-              <label key={m.value} className="flex cursor-pointer gap-3.5 rounded-lg border border-line p-4 has-checked:border-navy-900 has-checked:bg-mist">
-                <input type="radio" name="payment_method" value={m.value} checked={method === m.value} onChange={() => setMethod(m.value)} className="mt-1 size-5 accent-navy-900" />
+              <label key={m.value} className="flex cursor-pointer gap-3.5 rounded-lg border border-line p-4 has-checked:border-coal-900 has-checked:bg-mist">
+                <input type="radio" name="payment_method" value={m.value} checked={method === m.value} onChange={() => setMethod(m.value)} className="mt-1 size-5 accent-coal-900" />
                 <span><span className="block font-semibold">{m.label}</span><span className="text-steel">{m.text}</span></span>
               </label>
             ))}
@@ -100,8 +100,8 @@ export function CheckoutForm({ customer }: { customer: Customer | null }) {
         <div className="mt-5 space-y-3">
           <FormError>{state.message}</FormError>
           {unavailable.length > 0
-            ? <Link href="/cart" className="btn-navy w-full">Fix cart to continue</Link>
-            : <button disabled={state.busy} className="btn-gold w-full">{state.busy ? "Sending" : method === "quote" ? "Request quote" : "Place order"}</button>}
+            ? <Link href="/cart" className="btn-dark w-full">Fix cart to continue</Link>
+            : <button disabled={state.busy} className="btn-dark w-full">{state.busy ? "Sending" : method === "quote" ? "Request quote" : "Place order"}</button>}
         </div>
       </aside>
     </form>

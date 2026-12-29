@@ -21,7 +21,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
   return (
     <div className="shell max-w-4xl py-10">
       {(await searchParams).placed && (
-        <p role="status" className="mb-6 rounded-lg bg-navy-900 px-5 py-4 text-lg font-medium text-white">
+        <p role="status" className="mb-6 rounded-lg bg-coal-900 px-5 py-4 text-lg font-medium text-white">
           {quote ? "Quote request sent." : "Order placed."} We will call {order.phone} to confirm.
         </p>
       )}
@@ -30,7 +30,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
       <StatusSteps status={order.status} />
 
       {order.payment_method === "bank_transfer" && (
-        <section className="mt-8 rounded-xl border border-gold bg-gold/10 p-6">
+        <section className="mt-8 rounded-xl border border-coal-900 bg-white p-6">
           <h2 className="text-xl">Bank transfer</h2>
           <p className="mt-2 whitespace-pre-line">{order.bank_details || "We will send the account details by phone or WhatsApp when we confirm your order."}</p>
           <p className="mt-2">Write {order.number} as the payment reference.</p>
@@ -54,7 +54,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
         </section>
       </div>
       <div className="mt-8 flex flex-wrap gap-3">
-        <a href={whatsappLink(`Assalam o Alaikum, I am asking about my order ${order.number}.`)} target="_blank" rel="noopener" className="btn-gold"><WhatsAppIcon />Ask about this order</a>
+        <a href={whatsappLink(`Assalam o Alaikum, I am asking about my order ${order.number}.`)} target="_blank" rel="noopener" className="btn-dark"><WhatsAppIcon />Ask about this order</a>
         <Link href="/shop" className="btn-line">Continue shopping</Link>
       </div>
     </div>

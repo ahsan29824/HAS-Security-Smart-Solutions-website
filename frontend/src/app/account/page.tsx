@@ -17,7 +17,7 @@ export default async function AccountPage() {
     <>
       <div className="bg-mist">
         <div className="shell flex flex-wrap items-center gap-4 py-8 sm:gap-5 sm:py-12">
-          <span aria-hidden="true" className="grid size-14 shrink-0 place-items-center rounded-full bg-gold-bright text-2xl font-semibold sm:size-18">{customer.name.charAt(0).toUpperCase()}</span>
+          <span aria-hidden="true" className="grid size-14 shrink-0 place-items-center rounded-full bg-silver text-2xl font-semibold sm:size-18">{customer.name.charAt(0).toUpperCase()}</span>
           <div className="min-w-0 flex-1"><h1 className="text-2xl sm:text-4xl">{customer.name}</h1><p className="truncate text-steel">{customer.email}</p></div>
           <LogoutButton />
         </div>
@@ -26,7 +26,7 @@ export default async function AccountPage() {
         <section>
           <h2 className="text-2xl">Your orders</h2>
           {orders.length === 0 ? (
-            <div className="mt-4 rounded-2xl bg-mist p-6"><p>You have not ordered yet. Orders you place while logged in appear here.</p><Link href="/shop" className="btn-navy mt-4">Shop products</Link></div>
+            <div className="mt-4 rounded-2xl bg-mist p-6"><p>You have not ordered yet. Orders you place while logged in appear here.</p><Link href="/shop" className="btn-dark mt-4">Shop products</Link></div>
           ) : (
             <ul className="mt-4 space-y-4">
               {orders.map((o) => (

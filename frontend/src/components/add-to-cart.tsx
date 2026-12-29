@@ -10,11 +10,11 @@ import { Inquire } from "./inquire";
 export function AddToCart({ product, withQuantity = false }: { product: Product; withQuantity?: boolean }) {
   const [quantity, setQuantity] = useState(1);
   if (product.price === null) {
-    return <Inquire product={product} className="btn-navy px-3 whitespace-nowrap max-sm:rounded-xl" />;
+    return <Inquire product={product} className="btn-dark px-3 whitespace-nowrap max-sm:rounded-xl" />;
   }
-  if (!product.purchasable) return <button type="button" disabled className="btn-navy px-3 whitespace-nowrap max-sm:rounded-xl">Out of stock</button>;
+  if (!product.purchasable) return <button type="button" disabled className="btn-dark px-3 whitespace-nowrap max-sm:rounded-xl">Out of stock</button>;
   const button = (
-    <button type="button" onClick={() => cart.add(product, quantity)} className={`${withQuantity ? "btn-gold flex-1 px-3" : "btn-navy px-3 max-sm:rounded-xl"} whitespace-nowrap`}>
+    <button type="button" onClick={() => cart.add(product, quantity)} className={`${withQuantity ? "btn-dark flex-1 px-3" : "btn-dark px-3 max-sm:rounded-xl"} whitespace-nowrap`}>
       <Icon name="cart" className="size-5" />Add to cart
     </button>
   );

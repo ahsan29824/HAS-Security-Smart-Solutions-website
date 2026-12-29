@@ -11,7 +11,7 @@ export function CartPageView() {
   if (items.length === 0) {
     return (
       <EmptyState photo="bullet" title="Your cart is empty" text="Add cameras, locks, alarms or anything else you need, and it will wait for you here.">
-        <Link href="/shop" className="btn-navy">Shop products</Link>
+        <Link href="/shop" className="btn-dark">Shop products</Link>
         <Link href="/contact" className="btn-line">Ask us what you need</Link>
       </EmptyState>
     );
@@ -25,7 +25,7 @@ export function CartPageView() {
         <p className="mt-2 text-steel">We confirm delivery and installation charges by phone.</p>
         {unavailable.length > 0
           ? <p className="mt-5 text-danger">Remove the unavailable products to continue.</p>
-          : <Link href="/checkout" className="btn-gold mt-5 w-full">Checkout</Link>}
+          : <Link href="/checkout" className="btn-dark mt-5 w-full">Checkout</Link>}
         <Link href="/shop" className="btn-line mt-3 w-full">Continue shopping</Link>
       </aside>
     </div>

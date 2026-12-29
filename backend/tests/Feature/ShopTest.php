@@ -95,6 +95,49 @@ class ShopTest extends TestCase
         $range = $this->getJson('/api/v1/products?min_price=5000&max_price=20000&per_page=48')->collect('data')->pluck('price');
         $this->assertNotEmpty($range);
         $this->assertTrue($range->every(fn ($p) => $p >= 5000 && $p <= 20000));
+
+        $soldOut = Product::first();
+        $soldOut->update(['stock_status' => 'out_of_stock']);
+        $listed = $this->getJson('/api/v1/products?in_stock=1&per_page=48')->assertOk()->collect('data');
+        $this->assertNotEmpty($listed);
+        $this->assertNotContains($soldOut->id, $listed->pluck('id'));
+    }
+
+    public function test_the_range_is_added_once_and_never_overwrites_the_shop(): void
+    {
+        $before = Product::count();
+        $lastId = Product::max('id');
+        $total = count(json_decode(file_get_contents(database_path('seeders/data/range.json')), true)['products']);
+        Product::first()->update(['sku' => 'ds-7616nxi-i2/s', 'name' => 'Edited by the owner']);
+
+        $this->artisan('shop:add-range')->assertSuccessful();
+        $this->assertSame($before + $total - 1, Product::count());
+        $this->assertDatabaseHas('products', ['sku' => 'ds-7616nxi-i2/s', 'name' => 'Edited by the owner']);
+
+        $this->artisan('shop:add-range')->assertSuccessful();
+        $this->assertSame($before + $total - 1, Product::count());
+
+        // The range has no agreed stock, so nothing in it may claim to be in stock.
+        $this->assertSame(0, Product::whereJsonLength('images', 0)->where('stock_status', 'in_stock')->count());
+        $slug = Product::where('stock_status', 'on_order')->value('slug');
+        $this->getJson("/api/v1/products/{$slug}")->assertOk()->assertJsonPath('data.purchasable', false);
+        $this->assertLessThanOrEqual($lastId, collect($this->getJson('/api/v1/products')->json('data'))->max('id'));
+    }
+
+    public function test_photos_are_added_only_to_products_without_one(): void
+    {
+        [$bare, $done] = Product::take(2)->get();
+        $bare->update(['images' => []]);
+        $kept = $done->images;
+        $folder = Storage::disk('public')->path('incoming');
+        Storage::disk('public')->put("incoming/{$bare->slug}.webp", 'new photo');
+        Storage::disk('public')->put("incoming/{$done->slug}.webp", 'other photo');
+
+        $this->artisan('shop:add-photos', ['folder' => $folder])->assertSuccessful();
+
+        $this->assertSame(["products/photos/{$bare->slug}.webp"], $bare->fresh()->images);
+        Storage::disk('public')->assertExists($bare->fresh()->images[0]);
+        $this->assertSame($kept, $done->fresh()->images);
     }
 
     public function test_hidden_products_and_categories_are_not_public(): void

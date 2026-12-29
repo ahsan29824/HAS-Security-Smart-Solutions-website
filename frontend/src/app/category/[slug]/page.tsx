@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { FaqSection } from "@/components/faq";
-import { PageIntro } from "@/components/page-parts";
 import { cleanQuery, ShopView, type ShopSearch } from "@/components/shop-view";
 import { getCategories } from "@/lib/api";
-import { photoName } from "@/lib/category-photo";
 import { categoryFaqs } from "@/lib/faqs";
 import { describe, pageMeta } from "@/lib/meta";
 
@@ -34,8 +32,7 @@ export default async function CategoryPage({ params, searchParams }: Props) {
   const faqs = categoryFaqs[category.icon];
   return (
     <>
-      <PageIntro title={category.name} text={category.description} trail={[{ name: "Shop", href: "/shop" }, { name: category.name, href: `/category/${category.slug}` }]} photo={photoName(category.icon)} />
-      <ShopView category={category} query={query} basePath={`/category/${category.slug}`} />
+      <ShopView category={category} query={query} basePath={`/category/${category.slug}`} title={category.name} text={category.description} trail={[{ name: "Shop", href: "/shop" }, { name: category.name, href: `/category/${category.slug}` }]} />
       {faqs && query.size === 0 && <FaqSection title="Before you buy" faqs={faqs} className="pt-8 lg:pt-14" />}
     </>
   );

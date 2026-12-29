@@ -1,15 +1,16 @@
 "use client";
 
-import Image from "next/image";
+import Image from "./photo";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { rupees } from "@/lib/site";
 import type { Product } from "@/lib/types";
 import { Icon } from "./icons";
 
 export function SearchBox() {
   const router = useRouter();
+  const id = useId();
   const box = useRef<HTMLFormElement>(null);
   const [term, setTerm] = useState("");
   const [open, setOpen] = useState(false);
@@ -54,17 +55,17 @@ export function SearchBox() {
         router.push(query ? `/shop?search=${encodeURIComponent(query)}` : "/shop");
       }}
     >
-      <label htmlFor="site-search" className="sr-only">Search products</label>
+      <label htmlFor={id} className="sr-only">Search products</label>
       <input
-        id="site-search" type="search" autoComplete="off" value={term} maxLength={100}
-        placeholder="Search"
+        id={id} type="search" autoComplete="off" value={term} maxLength={100}
+        placeholder="Search..."
         onChange={(e) => { setTerm(e.target.value); setOpen(true); }}
         onFocus={() => setOpen(true)}
-        className="w-full rounded-full border-2 border-navy-900 bg-white py-2 pr-15 pl-5 text-[1rem] placeholder:text-[#5d6c82]"
+        className="w-full rounded-md border border-line bg-page py-2.5 pr-13 pl-3 text-[1rem] lg:py-2 lg:text-sm lg:leading-[1.375rem] placeholder:text-[#5f6567]"
       />
-      <button type="submit" aria-label="Search" className="absolute inset-y-0 right-0 grid w-14 place-items-center rounded-r-full bg-navy-900 text-white transition-colors duration-200 hover:bg-navy-700"><Icon name="search" /></button>
+      <button type="submit" aria-label="Search" className="absolute inset-y-0 right-0 grid w-12 place-items-center rounded-r-md text-coal-900 transition-colors duration-200 hover:bg-silver"><Icon name="search" /></button>
       {results && (
-        <div className="absolute inset-x-0 top-full z-50 mt-2 overflow-hidden lg:right-auto lg:w-full lg:min-w-[28rem] rounded-2xl border border-line bg-white shadow-xl shadow-navy-950/15">
+        <div className="absolute inset-x-0 top-full z-50 mt-2 overflow-hidden lg:right-auto lg:w-full lg:min-w-[28rem] rounded-xl border border-line bg-white shadow-xl shadow-coal-950/15">
           {results.products.length === 0 ? (
             <p className="p-4">Nothing matches “{results.term}”. Try a shorter word, such as camera or lock.</p>
           ) : (
@@ -72,7 +73,7 @@ export function SearchBox() {
               {results.products.map((p) => (
                 <li key={p.id}>
                   <Link href={`/product/${p.slug}`} onClick={() => setOpen(false)} className="flex items-center gap-3 px-3 py-2 hover:bg-mist focus-visible:bg-mist">
-                    {p.images[0] && <Image src={p.images[0]} alt="" width={48} height={48} className="size-12 object-contain" />}
+                    {p.images[0] ? <Image src={p.images[0]} alt="" width={48} height={48} className="size-12 object-contain" /> : <span className="grid size-12 shrink-0 place-items-center rounded-lg bg-mist text-steel"><Icon name={p.category.icon} className="size-6" /></span>}
                     <span className="min-w-0 flex-1 truncate font-medium">{p.name}</span>
                     {p.price !== null && <span className="shrink-0 text-steel">{rupees(p.price)}</span>}
                   </Link>

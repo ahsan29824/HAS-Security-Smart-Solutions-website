@@ -24,7 +24,7 @@ function useForm(path: string, onDone: (data: unknown) => void, method: "POST" |
 }
 
 const Card = ({ title, children }: { title: string; children: ReactNode }) => (
-  <div className="-mb-14 bg-mist py-10 sm:-mb-20 sm:py-20"><div className="shell"><div className="mx-auto max-w-md rounded-3xl bg-white p-6 shadow-xl shadow-navy-950/5 sm:p-10"><h1 className="mb-6 text-3xl">{title}</h1>{children}</div></div></div>
+  <div className="pt-8 sm:pt-14"><div className="shell"><div className="mx-auto max-w-md panel p-6 sm:p-10"><h1 className="mb-6 text-3xl">{title}</h1>{children}</div></div></div>
 );
 
 /** Only paths on this website, so a crafted link cannot send people elsewhere after login. */
@@ -43,7 +43,7 @@ export function LoginForm({ next }: { next?: string }) {
         <TextField label="Email or phone" name="login" autoComplete="username" />
         <TextField label="Password" name="password" type="password" autoComplete="current-password" />
         <FormError>{form.message}</FormError>
-        <button disabled={form.busy} className="btn-gold w-full">{form.busy ? "Logging in" : "Log in"}</button>
+        <button disabled={form.busy} className="btn-dark w-full">{form.busy ? "Logging in" : "Log in"}</button>
       </form>
       <p className="mt-5"><Link href="/forgot-password" className="text-link underline">Forgot your password?</Link></p>
       <p className="mt-2">New here? <Link href={`/register${next ? `?next=${encodeURIComponent(next)}` : ""}`} className="text-link underline">Create an account</Link></p>
@@ -62,7 +62,7 @@ export function RegisterForm({ next }: { next?: string }) {
         <TextField label="Password" name="password" type="password" autoComplete="new-password" minLength={8} hint="At least 8 characters." error={form.errors.password} />
         <TextField label="Repeat password" name="password_confirmation" type="password" autoComplete="new-password" minLength={8} />
         <FormError>{form.message}</FormError>
-        <button disabled={form.busy} className="btn-gold w-full">{form.busy ? "Creating account" : "Create account"}</button>
+        <button disabled={form.busy} className="btn-dark w-full">{form.busy ? "Creating account" : "Create account"}</button>
       </form>
       <p className="mt-5">Already have an account? <Link href="/login" className="text-link underline">Log in</Link></p>
     </Card>
@@ -78,7 +78,7 @@ export function ForgotForm() {
         <form onSubmit={form.onSubmit} className="space-y-5">
           <TextField label="Email" name="email" type="email" autoComplete="email" error={form.errors.email} hint="We will send you a link to choose a new password." />
           <FormError>{form.message}</FormError>
-          <button disabled={form.busy} className="btn-gold w-full">{form.busy ? "Sending" : "Send reset link"}</button>
+          <button disabled={form.busy} className="btn-dark w-full">{form.busy ? "Sending" : "Send reset link"}</button>
         </form>
       )}
     </Card>
@@ -90,13 +90,13 @@ export function ResetForm({ token, email }: { token: string; email: string }) {
   const form = useForm("/auth/reset-password", () => setDone(true));
   return (
     <Card title="Choose a new password">
-      {done ? <><p role="status">Password changed.</p><Link href="/login" className="btn-gold mt-5">Log in</Link></> : (
+      {done ? <><p role="status">Password changed.</p><Link href="/login" className="btn-dark mt-5">Log in</Link></> : (
         <form onSubmit={form.onSubmit} className="space-y-5">
           <input type="hidden" name="token" value={token} /><input type="hidden" name="email" value={email} />
           <TextField label="New password" name="password" type="password" autoComplete="new-password" minLength={8} hint="At least 8 characters." error={form.errors.password} />
           <TextField label="Repeat password" name="password_confirmation" type="password" autoComplete="new-password" minLength={8} />
           <FormError>{form.message}</FormError>
-          <button disabled={form.busy} className="btn-gold w-full">{form.busy ? "Saving" : "Save password"}</button>
+          <button disabled={form.busy} className="btn-dark w-full">{form.busy ? "Saving" : "Save password"}</button>
         </form>
       )}
     </Card>
@@ -114,7 +114,7 @@ export function ProfileForm({ customer }: { customer: Customer }) {
       <TextField label="Address" name="address" optional defaultValue={customer.address ?? ""} autoComplete="street-address" error={form.errors.address} />
       <TextField label="City" name="city" optional defaultValue={customer.city ?? ""} autoComplete="address-level2" error={form.errors.city} />
       <FormError>{form.message}</FormError>
-      <button disabled={form.busy} className="btn-navy">{form.busy ? "Saving" : "Save details"}</button>
+      <button disabled={form.busy} className="btn-dark">{form.busy ? "Saving" : "Save details"}</button>
       {saved && <span role="status" className="ml-4 font-medium text-[#0f7a40]">Details saved</span>}
     </form>
   );

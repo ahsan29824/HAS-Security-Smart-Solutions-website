@@ -23,6 +23,15 @@ class Category extends Model
         'gate' => 'Gate barrier',
         'network' => 'Networking',
         'building' => 'Smart building',
+        'ipcam' => 'IP camera',
+        'ptz' => 'PTZ camera',
+        'recorder' => 'Recorder',
+        'home' => 'Smart home camera',
+        'dash' => 'Dashcam',
+        'display' => 'Display',
+        'speaker' => 'Loudspeaker',
+        'conference' => 'Conference microphone',
+        'proaudio' => 'Pro audio',
         'shield' => 'Shield',
     ];
 

@@ -4,7 +4,7 @@ export type Category = {
 };
 export type Product = {
   id: number; name: string; slug: string; sku: string | null; short_description: string | null;
-  price: number | null; stock_status: "in_stock" | "out_of_stock"; purchasable: boolean; images: string[];
+  price: number | null; stock_status: "in_stock" | "on_order" | "out_of_stock"; purchasable: boolean; images: string[];
   brand: { name: string; slug: string } | null; category: { name: string; slug: string; icon: string };
 };
 export type ProductDetail = Product & {
