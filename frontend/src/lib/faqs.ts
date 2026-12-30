@@ -4,7 +4,7 @@ export const homeFaqs: Faq[] = [
   { q: "Is the site survey really free?", a: "Yes. We visit your home, shop or office in Karachi, look at what you need and give you a written price. You decide after that." },
   { q: "Can I buy only the equipment and install it myself?", a: "Yes. Tap Inquire now on any product in the shop to ask us on WhatsApp or by email. If you need help with fitting later, call us and we will quote for the work." },
   { q: "How can I pay?", a: "By cash on delivery or bank transfer. We confirm delivery and fitting charges by phone before anything is sent." },
-  { q: "Which CCTV brands do you supply?", a: "Hikvision and Dahua cameras, recorders and complete packages." },
+  { q: "Which CCTV brands do you supply?", a: "Hikvision, Dahua, Imou, Tiandy and EZVIZ cameras, with recorders and complete packages." },
   { q: "Do you help after the installation?", a: "Yes. Call or WhatsApp the same number for service, repairs, extra devices or changes to your system." },
 ];
 

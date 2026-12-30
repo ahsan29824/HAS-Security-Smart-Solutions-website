@@ -16,7 +16,7 @@ function BrandWatcher({ onChange }: { onChange: (brand: string | null) => void }
   return null;
 }
 
-const nameStyle = "relative flex items-center gap-1.5 px-3 py-4 leading-[1.5625rem] font-display text-base font-medium whitespace-nowrap transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:bg-graphite after:transition-transform after:duration-300 after:ease-soft hover:text-graphite hover:after:scale-x-100 xl:gap-2 xl:px-[1.6rem]";
+const nameStyle = "relative flex items-center gap-1 px-1.5 py-4 leading-[1.5625rem] font-display text-base font-medium whitespace-nowrap transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:bg-graphite after:transition-transform after:duration-300 after:ease-soft hover:text-graphite hover:after:scale-x-100 xl:gap-2 xl:px-[1.05rem] min-[90rem]:px-[1.6rem]";
 
 /** The desktop menu. A panel opens when the mouse rests on its name, or with a click by touch and keyboard. */
 export function MainMenu({ items }: { items: MenuItem[] }) {

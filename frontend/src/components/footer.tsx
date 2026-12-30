@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer className="mt-10 text-sm leading-normal lg:mt-12">
       <div className="shell grid gap-x-8 gap-y-7 pb-7 grid-cols-2 lg:grid-cols-[0.8fr_1fr_1fr_1.35fr] xl:grid-cols-[0.7fr_0.9fr_0.9fr_1.2fr_1.6fr]">
-        <FooterList title="Shop Now" links={[{ href: "/", label: "Home" }, navLinks[0], { href: "/brands", label: "Brands" }, { href: "/shop?brand=hikvision", label: "Hikvision" }, { href: "/shop?brand=dahua", label: "Dahua" }, { href: "/account", label: "My account" }]} />
+        <FooterList title="Shop Now" links={[{ href: "/", label: "Home" }, navLinks[0], { href: "/brands", label: "Brands" }, { href: "/shop?brand=hikvision", label: "Hikvision" }, { href: "/shop?brand=dahua", label: "Dahua" }, { href: "/shop?brand=imou", label: "Imou" }, { href: "/shop?brand=tiandy", label: "Tiandy" }, { href: "/account", label: "My account" }]} />
         <FooterList title="Help" links={helpLinks} />
         <FooterList title="Company" wide links={[...navLinks.slice(1), { href: "/privacy", label: "Cookie and privacy policy" }, { href: "/terms", label: "Terms of service" }, { href: "/data-deletion", label: "Data deletion" }]} />
         <div className="max-sm:col-span-2">

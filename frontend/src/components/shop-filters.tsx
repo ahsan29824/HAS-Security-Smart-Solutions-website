@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useTransition, type FormEvent, type ReactNode } from "react";
+import { inMenuOrder } from "@/lib/brands";
 import { rupees } from "@/lib/site";
 import type { Filters } from "@/lib/types";
 import { Icon } from "./icons";
@@ -58,7 +59,7 @@ export function ShopLayout({ filters, query, basePath, categories, title, tools,
         >
           {filters.brands.length > 0 && (
             <Section title="Brand" open={chosenBrands.length > 0}>
-              {filters.brands.map((b) => (
+              {inMenuOrder(filters.brands).map((b) => (
                 <label key={b.slug} className={check}>
                   <input type="checkbox" name="brand" value={b.slug} defaultChecked={chosenBrands.includes(b.slug)} className="size-4.5 accent-coal-900" />
                   {b.name}<span className="text-sm text-steel">({b.products_count})</span>

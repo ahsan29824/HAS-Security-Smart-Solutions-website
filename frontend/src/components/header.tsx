@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getCategories, getProducts, pricesShown } from "@/lib/api";
+import { menuBrands } from "@/lib/brands";
 import { categoryPhoto } from "@/lib/category-photo";
 import { site } from "@/lib/site";
 import { AccountLink } from "./account-link";
@@ -26,12 +27,11 @@ export const helpLinks = [
   { href: "/faq", label: "Questions and answers" },
 ];
 
-const brands = [{ slug: "hikvision", label: "Hikvision" }, { slug: "dahua", label: "Dahua" }, { slug: "bosch", label: "Bosch" }, { slug: "ezviz", label: "EZVIZ" }];
-const brandLinks = brands.map((b) => ({ href: `/shop?brand=${b.slug}`, label: b.label }));
+const brandLinks = menuBrands.map((b) => ({ href: `/shop?brand=${b.slug}`, label: b.label }));
 
 const audio = ["public-address", "conference-systems", "pro-audio"];
 
-async function brandItem({ slug, label }: (typeof brands)[number]): Promise<MenuItem> {
+async function brandItem({ slug, label }: (typeof menuBrands)[number]): Promise<MenuItem> {
   const { data, meta } = await getProducts(new URLSearchParams({ brand: slug, per_page: "8" }));
   const href = `/shop?brand=${slug}`;
   const tiles = data.filter((p) => p.images[0]).map((p) => ({ href: `/product/${p.slug}`, label: p.name, photo: p.images[0], note: p.sku ?? label }));
@@ -46,7 +46,7 @@ async function brandItem({ slug, label }: (typeof brands)[number]): Promise<Menu
 }
 
 export async function Header() {
-  const [categories, prices, ...brandItems] = await Promise.all([getCategories(), pricesShown(), ...brands.map(brandItem)]);
+  const [categories, prices, ...brandItems] = await Promise.all([getCategories(), pricesShown(), ...menuBrands.map(brandItem)]);
   const audioLinks = categories.filter((c) => audio.includes(c.slug)).map((c) => ({ href: `/category/${c.slug}`, label: c.name }));
   const items: MenuItem[] = [
     {
