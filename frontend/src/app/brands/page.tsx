@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageIntro } from "@/components/page-parts";
 import { Reveal } from "@/components/reveal";
+import { BrandLogo } from "@/components/brand-logo";
 import { getCategories, getFilters } from "@/lib/api";
 import { inMenuOrder } from "@/lib/brands";
 import { categoryPhoto } from "@/lib/category-photo";
@@ -28,7 +29,7 @@ const about: Record<string, { text: string; photo: string }> = {
 
 const card = "group flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white transition-shadow duration-300 hover:shadow-lg hover:shadow-coal-950/10";
 
-function Card({ name, text, note, photo, href }: { name: string; text: string; note: string; photo: string; href: string }) {
+function Card({ slug, name, text, note, photo, href }: { slug: string; name: string; text: string; note: string; photo: string; href: string }) {
   const banner = photo.startsWith("/deck/");
   return (
     <Link href={href} className={card}>
@@ -36,7 +37,10 @@ function Card({ name, text, note, photo, href }: { name: string; text: string; n
         <Image src={photo} alt="" fill sizes="(min-width: 1024px) 400px, (min-width: 640px) 48vw, 94vw" className={`transition-transform duration-700 ease-soft group-hover:scale-104 ${banner ? "object-cover object-[92%_50%]" : "object-contain p-6 mix-blend-multiply"}`} />
       </span>
       <span className="flex flex-1 flex-col p-5 sm:p-6">
-        <span className="font-display text-2xl font-semibold">{name}</span>
+        <span className="flex items-center justify-between gap-4">
+          <span className="font-display text-2xl font-semibold">{name}</span>
+          <BrandLogo slug={slug} />
+        </span>
         <span className="mt-1.5 text-steel">{text}</span>
         <span className="mt-auto pt-4 font-medium underline underline-offset-4">{note}</span>
       </span>
@@ -53,7 +57,7 @@ export default async function BrandsPage() {
         <Reveal className="grid gap-4 pt-5 sm:grid-cols-2 sm:gap-5 lg:gap-6 xl:grid-cols-4">
           {inMenuOrder([...brands].sort((a, b) => b.products_count - a.products_count)).map((b) => {
             const { text, photo } = about[b.slug] ?? { text: "Available in our online shop.", photo: "/cutouts/kit.webp" };
-            return <Card key={b.slug} name={b.name} text={text} note={`${b.products_count} ${b.products_count === 1 ? "product" : "products"} in the shop`} photo={photo} href={`/shop?brand=${b.slug}`} />;
+            return <Card key={b.slug} slug={b.slug} name={b.name} text={text} note={`${b.products_count} ${b.products_count === 1 ? "product" : "products"} in the shop`} photo={photo} href={`/shop?brand=${b.slug}`} />;
           })}
         </Reveal>
         <section className="pt-10 lg:pt-16">

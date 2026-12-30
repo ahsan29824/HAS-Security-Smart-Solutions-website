@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getCategories, getFilters, getProducts } from "@/lib/api";
 import { site } from "@/lib/site";
 import type { Category } from "@/lib/types";
+import { BrandLogo } from "./brand-logo";
 import { Icon } from "./icons";
 import { Breadcrumbs, JsonLd, type Crumb } from "./page-parts";
 import { ProductGrid } from "./product-card";
@@ -31,9 +32,9 @@ function pageList(page: number, pages: number) {
   return near.flatMap((n, i) => (i > 0 && n - near[i - 1] > 1 ? [0, n] : [n]));
 }
 
-type Props = { category?: Category; query: URLSearchParams; basePath: string; title: string; text?: string | null; trail: Crumb[] };
+type Props = { category?: Category; query: URLSearchParams; basePath: string; title: string; text?: string | null; trail: Crumb[]; brand?: string };
 
-export async function ShopView({ category, query, basePath, title, text, trail }: Props) {
+export async function ShopView({ category, query, basePath, title, text, trail, brand }: Props) {
   const list = query.get("view") === "list";
   const apiQuery = new URLSearchParams(query);
   apiQuery.delete("view");
@@ -67,6 +68,7 @@ export async function ShopView({ category, query, basePath, title, text, trail }
         title={
           <>
             <Breadcrumbs trail={trail} />
+            {brand && <BrandLogo slug={brand} className="mt-3 mb-2.5 h-7 sm:h-8" />}
             <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3">
               <h1 className="font-sans text-2xl font-extrabold">{title}</h1>
               <p className="text-copy text-steel" role="status">{total} {total === 1 ? "product" : "products"}</p>

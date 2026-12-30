@@ -51,7 +51,7 @@ export default async function ShopPage({ searchParams }: Props) {
       query={query} basePath="/shop"
       title={search ? `Search results for “${search}”` : brand ? `${brand.name} products` : "All Products"}
       text={search ? undefined : "Tap Inquire now on any product to ask us on WhatsApp or by email. Pay by cash on delivery or bank transfer."}
-      trail={trail}
+      trail={trail} brand={brand?.slug}
     />
   );
 }
