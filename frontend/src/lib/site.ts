@@ -9,9 +9,18 @@ export const site = {
   phoneIntl: "+923712456183",
   whatsapp: "923712456183",
   email: "hasanansarisolution@gmail.com",
-  location: "Karachi, Pakistan",
+  street: "Shop 16A, Mobile Market, Sector 12, Orangi Town",
+  city: "Karachi",
+  postcode: "75800",
+  map: "https://www.google.com/maps?cid=15953744507720054620",
+  social: [
+    { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/hasanansarisecuritysmartsolution" },
+    { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/has.security.solutions" },
+  ],
   url: (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
 };
+
+export const address = `${site.street}, ${site.city} ${site.postcode}`;
 
 export const whatsappLink = (text: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 

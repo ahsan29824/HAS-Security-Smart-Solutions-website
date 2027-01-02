@@ -42,9 +42,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             logo: `${site.url}/apple-icon`,
             telephone: "+92-371-2456183",
             email: site.email,
-            address: { "@type": "PostalAddress", addressLocality: "Karachi", addressRegion: "Sindh", addressCountry: "PK" },
+            address: { "@type": "PostalAddress", streetAddress: site.street, addressLocality: site.city, addressRegion: "Sindh", postalCode: site.postcode, addressCountry: "PK" },
+            hasMap: site.map,
             areaServed: { "@type": "City", name: "Karachi" },
             currenciesAccepted: "PKR",
+            sameAs: site.social.map((s) => s.href),
           }}
         />
         <JsonLd data={{ "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, alternateName: "HAS Security", url: site.url, inLanguage: "en-PK", publisher: { "@id": `${site.url}/#business` } }} />

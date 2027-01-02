@@ -16,6 +16,8 @@ const paths: Record<string, React.ReactNode> = {
   speaker: <><path d="M4 9.5h4L15 5v14l-7-4.5H4z" /><path d="M18 9a4.5 4.5 0 0 1 0 6" /></>,
   conference: <><path d="M4 20h16l-2-5H6zM12 15c0-5 1-7 4-8.5" /><circle cx="17.5" cy="5.5" r="2" /></>,
   proaudio: <><rect x="6" y="3" width="12" height="18" rx="1.5" /><circle cx="12" cy="14.5" r="3.5" /><circle cx="12" cy="7" r="1.5" /></>,
+  facebook: <path d="M14 21v-7h2.8l.5-3.3H14V8.6c0-1 .5-1.7 1.8-1.7h1.6V4a15 15 0 0 0-2.5-.2c-2.6 0-4.2 1.6-4.2 4.4v2.5H7.9V14h2.8v7z" />,
+  instagram: <><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="4" /><path d="M16.8 7.2h.01" /></>,
   shield: <path d="M12 3 5 5.5V11c0 4.5 3 8 7 10 4-2 7-5.5 7-10V5.5z" />,
   phone: <path d="M6 3h3l1.5 5L8 9.5a12 12 0 0 0 6.5 6.5L16 13.5l5 1.5v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z" />,
   mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 7 8.5 6 8.5-6" /></>,

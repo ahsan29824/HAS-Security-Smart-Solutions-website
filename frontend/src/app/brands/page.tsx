@@ -19,7 +19,7 @@ const about: Record<string, { text: string; photo: string }> = {
   bosch: { text: "Public address, voice evacuation and conference systems.", photo: "/deck/discuss-wide.webp" },
   itc: { text: "Speakers, amplifiers and conference units for every zone.", photo: "/deck/speakers-wide.webp" },
   ezviz: { text: "Wi-Fi, battery and 4G cameras for the home.", photo: "/deck/ezviz-wide.webp" },
-  dahua: { text: "IP camera packages with recorder, wiring and setup.", photo: "/catalogue/dahuacams.webp" },
+  dahua: { text: "HD and IP cameras, DVRs, NVRs and complete camera packages.", photo: "/catalogue/dahuacams.webp" },
   imou: { text: "Wi-Fi, solar and 4G cameras and video doorbells for the home.", photo: "/catalogue/imou.webp" },
   tiandy: { text: "IP cameras, recorders and PoE switches for homes and offices.", photo: "/catalogue/tiandy.webp" },
   "electro-voice": { text: "Speakers and microphones for halls and live events.", photo: "/deck/speakers-wide.webp" },

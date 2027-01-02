@@ -65,6 +65,19 @@ export function TalkPanel({ title = "Prefer to talk?", children }: { title?: str
   );
 }
 
+/** The shop's own pages on social media. */
+export function SocialLinks({ className = "" }: { className?: string }) {
+  return (
+    <ul className={`flex flex-wrap gap-2 ${className}`}>
+      {site.social.map((s) => (
+        <li key={s.name}>
+          <a href={s.href} target="_blank" rel="noopener" className="flex min-h-10 items-center gap-2 rounded-full border border-line bg-white px-4 text-sm lg:gap-1.5 lg:px-2.5 transition-colors duration-200 hover:border-ink"><Icon name={s.icon} className="size-4.5" />{s.name}</a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function Steps({ steps, className = "" }: { steps: string[]; className?: string }) {
   return (
     <ol className={`space-y-3 text-steel ${className}`}>

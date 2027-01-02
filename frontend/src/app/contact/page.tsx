@@ -1,9 +1,9 @@
 import { Icon } from "@/components/icons";
 import { InquiryForm } from "@/components/inquiry-form";
-import { PageIntro, Steps, TalkPanel } from "@/components/page-parts";
+import { PageIntro, SocialLinks, Steps, TalkPanel } from "@/components/page-parts";
 import { getCategories } from "@/lib/api";
 import { pageMeta } from "@/lib/meta";
-import { site } from "@/lib/site";
+import { address, site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Contact Us for a Free Site Survey in Karachi",
@@ -24,7 +24,11 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
         <TalkPanel>
           <h2 className="text-xl">What happens next</h2>
           <Steps steps={next} className="mt-4" />
-          <p className="mt-6 flex items-center gap-3 border-t border-line pt-6"><Icon name="pin" />{site.location}</p>
+          <div className="mt-6 border-t border-line pt-6">
+            <h2 className="text-xl">Our shop</h2>
+            <a href={site.map} target="_blank" rel="noopener" className="mt-3 flex gap-3 hover:underline"><Icon name="pin" />{address}</a>
+          </div>
+          <SocialLinks className="mt-5" />
         </TalkPanel>
       </div>
     </>

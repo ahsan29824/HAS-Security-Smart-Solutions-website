@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { generalWhatsapp, site } from "@/lib/site";
+import { address, generalWhatsapp, site } from "@/lib/site";
 import { helpLinks, navLinks } from "./header";
 import { Icon, WhatsAppIcon } from "./icons";
+import { SocialLinks } from "./page-parts";
 
 export function Footer() {
   return (
@@ -13,11 +14,12 @@ export function Footer() {
         <div className="max-sm:col-span-2">
           <FooterTitle>Connect with us</FooterTitle>
           <address className="mt-2 not-italic">
-            <a href={`tel:${site.phoneIntl}`} className={row}><Icon name="phone" className="size-4" />{site.phone}</a>
-            <a href={generalWhatsapp} target="_blank" rel="noopener" className={row}><WhatsAppIcon className="size-4" />WhatsApp</a>
-            <a href={`mailto:${site.email}`} className={`${row} whitespace-nowrap`}><Icon name="mail" className="size-4" />{site.email}</a>
-            <span className={row}><Icon name="pin" className="size-4" />{site.location}</span>
+            <a href={`tel:${site.phoneIntl}`} className={`${row} items-center`}><Icon name="phone" className="size-4" />{site.phone}</a>
+            <a href={generalWhatsapp} target="_blank" rel="noopener" className={`${row} items-center`}><WhatsAppIcon className="size-4" />WhatsApp</a>
+            <a href={`mailto:${site.email}`} className={`${row} items-center whitespace-nowrap`}><Icon name="mail" className="size-4" />{site.email}</a>
+            <a href={site.map} target="_blank" rel="noopener" className={`${row} items-start`}><Icon name="pin" className="mt-0.5 size-4" />{address}</a>
           </address>
+          <SocialLinks className="mt-2.5" />
         </div>
         <div className="col-span-2 lg:col-span-4 xl:col-span-1">
           <FooterTitle>{`${site.name} - About us`}</FooterTitle>
@@ -34,7 +36,7 @@ export function Footer() {
   );
 }
 
-const row = "flex items-center gap-2 py-1 lg:py-[0.1rem] text-steel [a&]:hover:text-ink [a&]:hover:underline";
+const row = "flex gap-2 py-1 lg:py-[0.1rem] text-steel [a&]:hover:text-ink [a&]:hover:underline";
 
 const FooterTitle = ({ children }: { children: string }) => <h2 className="text-lg lg:text-[1.09rem]">{children}</h2>;
 
